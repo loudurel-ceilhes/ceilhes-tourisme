@@ -108,15 +108,6 @@
       ]
     },
     {
-      "id": "ev-04e36f508e2e25b2",
-      "title": "Movie movie",
-      "category": "Événement",
-      "url": "/agenda.html#ev-04e36f508e2e25b2",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
       "id": "ev-0c522b889a9a6547",
       "title": "La grande expérience du professeur rafouh",
       "category": "Événement",
@@ -180,15 +171,6 @@
       "url": "/agenda.html#ev-150620829efa7b09"
     },
     {
-      "id": "ev-15602ea05f8f5194",
-      "title": "Projection : retour vers le futur de robert zemeckis",
-      "category": "Événement",
-      "url": "/agenda.html#ev-15602ea05f8f5194",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
       "id": "ev-1bbf8d4fa8eaccf7",
       "title": "Soirée raclette",
       "category": "Événement",
@@ -243,30 +225,11 @@
       ]
     },
     {
-      "id": "ev-315b158212e95b67",
-      "title": "Projection : les musiciens | grégory magne",
-      "category": "Événement",
-      "url": "/agenda.html#ev-315b158212e95b67",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
-      "id": "ev-35a55bc17ab4004a",
-      "title": "Rocc alter : sur le fil des possibles",
-      "category": "Événement",
-      "url": "/agenda.html#ev-35a55bc17ab4004a",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
       "id": "ev-3c7f42a6b1b86324",
       "title": "Marché traditionnel de lodève",
       "category": "Événement",
       "url": "/agenda.html#ev-3c7f42a6b1b86324",
       "dates": [
-        "2026-11-28",
         "2026-12-05",
         "2026-12-12",
         "2026-12-19",
@@ -326,15 +289,6 @@
       ]
     },
     {
-      "id": "ev-46aceb05244e01c8",
-      "title": "Visite guidée par matthieu gounelle",
-      "category": "Événement",
-      "url": "/agenda.html#ev-46aceb05244e01c8",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
       "id": "ev-53f399cd649c4441",
       "title": "Projection : l’armée des 12 singes de terry gilliam",
       "category": "Événement",
@@ -358,15 +312,6 @@
         "2027-06-06",
         "2027-07-04",
         "2027-08-01"
-      ]
-    },
-    {
-      "id": "ev-60f46990b11632f8",
-      "title": "Cine gouter : petite casbah | antoine colomb",
-      "category": "Événement",
-      "url": "/agenda.html#ev-60f46990b11632f8",
-      "dates": [
-        "2026-11-28"
       ]
     },
     {
@@ -563,15 +508,6 @@
       "url": "/agenda.html#ev-725cd1ff3cd252be"
     },
     {
-      "id": "ev-7812853921e550ab",
-      "title": "« faites un voeu »",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7812853921e550ab",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
       "id": "ev-7921bd4edebc8756",
       "title": "Rencontre avec l’art visionnaire & les peuples premiers",
       "category": "Événement",
@@ -597,15 +533,6 @@
         "2026-12-15",
         "2026-12-22",
         "2026-12-29"
-      ]
-    },
-    {
-      "id": "ev-7d7d0927ad62ed7e",
-      "title": "Fabrication de jeux optiques",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7d7d0927ad62ed7e",
-      "dates": [
-        "2026-11-28"
       ]
     },
     {
@@ -695,18 +622,8 @@
       "category": "Événement",
       "url": "/agenda.html#ev-a0e39b2c7adaa68d",
       "dates": [
-        "2026-11-28",
         "2026-12-26",
         "2027-01-23"
-      ]
-    },
-    {
-      "id": "ev-aaa23aff5c0634e0",
-      "title": "Salon du livre des auteurs locaux",
-      "category": "Événement",
-      "url": "/agenda.html#ev-aaa23aff5c0634e0",
-      "dates": [
-        "2026-11-28"
       ]
     },
     {
@@ -742,7 +659,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-aee9609f872362cd",
       "dates": [
-        "2026-11-28",
         "2026-12-02",
         "2026-12-04",
         "2026-12-05",
@@ -854,15 +770,6 @@
       "url": "/agenda.html#ev-b526c8d58ca0dd55"
     },
     {
-      "id": "ev-c0c3ec089800619b",
-      "title": "Broderie punk",
-      "category": "Événement",
-      "url": "/agenda.html#ev-c0c3ec089800619b",
-      "dates": [
-        "2026-11-28"
-      ]
-    },
-    {
       "id": "ev-c3a6ec1aa39ed753",
       "title": "Visite « flash »",
       "category": "Événement",
@@ -937,15 +844,6 @@
       "url": "/agenda.html#ev-dcf6ddc526216a1d",
       "dates": [
         "2026-12-03"
-      ]
-    },
-    {
-      "id": "ev-dfce64776c9fac89",
-      "title": "Kamishibaï d’ombre",
-      "category": "Événement",
-      "url": "/agenda.html#ev-dfce64776c9fac89",
-      "dates": [
-        "2026-11-28"
       ]
     },
     {
@@ -1064,15 +962,6 @@
       "url": "/agenda.html#ev-fa39084248d44556",
       "dates": [
         "2026-12-13"
-      ]
-    },
-    {
-      "id": "ev-fac6b6a4a12c19c9",
-      "title": "Projection : une journée particulière de ettore scola",
-      "category": "Événement",
-      "url": "/agenda.html#ev-fac6b6a4a12c19c9",
-      "dates": [
-        "2026-11-28"
       ]
     },
     {
