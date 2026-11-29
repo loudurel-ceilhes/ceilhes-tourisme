@@ -146,15 +146,6 @@
       ]
     },
     {
-      "id": "ev-13e09d6e2add290d",
-      "title": "Marché de noël",
-      "category": "Événement",
-      "url": "/agenda.html#ev-13e09d6e2add290d",
-      "dates": [
-        "2026-11-29"
-      ]
-    },
-    {
       "id": "ev-146a0b1ef64517e9",
       "title": "Atelier \"apprenez à vous soigner naturellement\"",
       "category": "Événement",
@@ -213,15 +204,6 @@
       "url": "/agenda.html#ev-2d98376f23043c88",
       "dates": [
         "2026-12-06"
-      ]
-    },
-    {
-      "id": "ev-3133641351b43269",
-      "title": "Projection : la jetée de chris marker",
-      "category": "Événement",
-      "url": "/agenda.html#ev-3133641351b43269",
-      "dates": [
-        "2026-11-29"
       ]
     },
     {
@@ -289,15 +271,6 @@
       ]
     },
     {
-      "id": "ev-53f399cd649c4441",
-      "title": "Projection : l’armée des 12 singes de terry gilliam",
-      "category": "Événement",
-      "url": "/agenda.html#ev-53f399cd649c4441",
-      "dates": [
-        "2026-11-29"
-      ]
-    },
-    {
       "id": "ev-603bb2c5c5e4adc1",
       "title": "Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\"",
       "category": "Événement",
@@ -339,7 +312,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-654e0e8c07db3eea",
       "dates": [
-        "2026-11-29",
         "2026-12-06",
         "2026-12-13",
         "2026-12-20",
@@ -541,7 +513,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-7da0a7e52e2dd50e",
       "dates": [
-        "2026-11-29",
         "2027-01-10"
       ]
     },
@@ -571,12 +542,6 @@
       "dates": [
         "2027-02-05"
       ]
-    },
-    {
-      "id": "ev-8c6cd865ef5888af",
-      "title": "Projection : naucisaä de la vallée du vent de hayao miyazaki",
-      "category": "Événement",
-      "url": "/agenda.html#ev-8c6cd865ef5888af"
     },
     {
       "id": "ev-8dcbd0c898653088",
@@ -844,15 +809,6 @@
       "url": "/agenda.html#ev-dcf6ddc526216a1d",
       "dates": [
         "2026-12-03"
-      ]
-    },
-    {
-      "id": "ev-e80370c6c8e1b54e",
-      "title": "Projection : interstellar de christopher nolan",
-      "category": "Événement",
-      "url": "/agenda.html#ev-e80370c6c8e1b54e",
-      "dates": [
-        "2026-11-29"
       ]
     },
     {
