@@ -485,6 +485,15 @@
       "url": "/agenda.html#ev-725cd1ff3cd252be"
     },
     {
+      "id": "ev-7812853921e550ab",
+      "title": "« faites un voeu »",
+      "category": "Événement",
+      "url": "/agenda.html#ev-7812853921e550ab",
+      "dates": [
+        "2026-12-29"
+      ]
+    },
+    {
       "id": "ev-7921bd4edebc8756",
       "title": "Rencontre avec l’art visionnaire & les peuples premiers",
       "category": "Événement",
@@ -634,7 +643,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-aee9609f872362cd",
       "dates": [
-        "2026-12-02",
         "2026-12-04",
         "2026-12-05",
         "2026-12-09",
@@ -859,7 +867,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-ee968489fc656cd8",
       "dates": [
-        "2026-12-02",
         "2026-12-09",
         "2026-12-16",
         "2026-12-23",
