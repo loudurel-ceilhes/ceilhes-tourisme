@@ -6,7 +6,7 @@
       "category": "Page du guide",
       "url": "/agenda.html",
       "description": "Concerts, marchés, fêtes et animations à Ceilhes-et-Rocozels, Avène, Lunas, Lodève, Sylvanès et Camarès. Mis à jour chaque jour.",
-      "keywords": " À Ceilhes-et-Rocozels Sortie nature : la rivière et sa forêt Atelier \"apprenez à vous soigner naturellement\" Aux alentours Animations a la médiathèque Anouck manzoni, anagogie - musée de lodève Atelier \"répare et café\" Cours de couture Rencontre avec l’art visionnaire & les peuples premiers Répare & vélo Rétrospective gaston arnal Séances au cinéma lutéva Sophrologie Still life with pomegranates Cinéma \"Moulin\" Marché de noël à l’atelier muska Repas spectacle de la sainte barbe Soirée de soutien au planning familial de lodève Visite guidée de l’exposition \"météorites entre ciel et terre\" Marché traditionnel de lodève Stage \" jeux de jambes\" Stage de poterie Stage de sculpture et modelage d’argile à lodève avec solveig lafitte Brocante - vide-grenier de lodève Les dimanches du patrimoine : l’hôtel de fleury : toute une histoire ! Marché de noël Rando telethon avec taill aventure Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\" Cours de gymnastique Journée mexicaine : conférence bien-être Journée mexicaine : déjeuner et loto Soirée karaoké Voyages sonores, gongs, bols chantants, didgeridoos Cercle de lecture Cinéma \"Documentaire - Gabin\" Concert de noël au profit de france choroïderemie Gratiferia Loto à lodève Projection du film \" naïs de marcel pagnol \" Après midi jeux de société Arty lab Cinéma \"Demain je tombe amoureux\" Feu d’artifice et apéritif de noël Repas et soirée animée de noël avec line 7 Visite « flash » Visite guidée famille de l’exposition «météorites entre ciel et terre » Escape game : urgence paléo famille La grande expérience du professeur rafouh La visite du passionné Mission cosmos : créez en famille ! Petites histoires de dino Cinéma \"Astérix le Royaume de Nubie\" Escape game : urgence paléo adulte Montée au clocher de la cathédrale "
+      "keywords": " À Ceilhes-et-Rocozels Sortie nature : la rivière et sa forêt Atelier \"apprenez à vous soigner naturellement\" Aux alentours Animations a la médiathèque Anouck manzoni, anagogie - musée de lodève Cinéma \"Moulin\" Cours de couture La magie de noël à lodève Marché de noël à l’atelier muska Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac Rencontre avec l’art visionnaire & les peuples premiers Répare & vélo Repas spectacle de la sainte barbe Rétrospective gaston arnal Séances au cinéma lutéva Soirée de soutien au planning familial de lodève Still life with pomegranates Visite guidée de l’exposition \"météorites entre ciel et terre\" Marché traditionnel de lodève Stage \" jeux de jambes\" Stage de poterie Stage de sculpture et modelage d’argile à lodève avec solveig lafitte Brocante - vide-grenier de lodève Les dimanches du patrimoine : l’hôtel de fleury : toute une histoire ! Marché de noël Rando telethon avec taill aventure Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\" Cours de gymnastique Journée mexicaine : conférence bien-être Journée mexicaine : déjeuner et loto Soirée karaoké Voyages sonores, gongs, bols chantants, didgeridoos Cercle de lecture Cinéma \"Documentaire - Gabin\" Concert de noël au profit de france choroïderemie Gratiferia Loto à lodève Projection du film \" naïs de marcel pagnol \" Après midi jeux de société Arty lab Cinéma \"Demain je tombe amoureux\" Feu d’artifice et apéritif de noël Repas et soirée animée de noël avec line 7 Lodève en fête ! animation et gourmandises de noël Visite « flash » Marché de noel de lodève Parade de noël et feu d’artifice Visite guidée famille de l’exposition «météorites entre ciel et terre » Escape game : urgence paléo famille La grande expérience du professeur rafouh La visit"
     },
     {
       "title": "Aux alentours",
@@ -317,6 +317,13 @@
       "keywords": ""
     },
     {
+      "title": "Lodève en fête ! animation et gourmandises de noël",
+      "category": "Événement",
+      "url": "/agenda.html#ev-09d3850993824a29",
+      "description": "Dates annoncées : 19 décembre 2026.",
+      "keywords": ""
+    },
+    {
       "title": "La grande expérience du professeur rafouh",
       "category": "Événement",
       "url": "/agenda.html#ev-0c522b889a9a6547",
@@ -349,6 +356,13 @@
       "category": "Événement",
       "url": "/agenda.html#ev-150620829efa7b09",
       "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Parade de noël et feu d’artifice",
+      "category": "Événement",
+      "url": "/agenda.html#ev-18e3ef5b49e23193",
+      "description": "Dates annoncées : 20 décembre 2026.",
       "keywords": ""
     },
     {
@@ -534,6 +548,13 @@
       "keywords": ""
     },
     {
+      "title": "Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac",
+      "category": "Événement",
+      "url": "/agenda.html#ev-8f754fa924dd36e5",
+      "description": "",
+      "keywords": ""
+    },
+    {
       "title": "Escape game : urgence paléo adulte",
       "category": "Événement",
       "url": "/agenda.html#ev-93d023620d13d879",
@@ -545,6 +566,13 @@
       "category": "Événement",
       "url": "/agenda.html#ev-9841604851e3c1eb",
       "description": "Dates annoncées : 3 janvier 2027 · 7 février 2027.",
+      "keywords": ""
+    },
+    {
+      "title": "Marché de noel de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-9852d2f92f552815",
+      "description": "Dates annoncées : 20 décembre 2026.",
       "keywords": ""
     },
     {
@@ -625,13 +653,6 @@
       "keywords": ""
     },
     {
-      "title": "Atelier \"répare et café\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-c3aa33642535166d",
-      "description": "Dates annoncées : 3 décembre 2026.",
-      "keywords": ""
-    },
-    {
       "title": "Journée mexicaine : conférence bien-être",
       "category": "Événement",
       "url": "/agenda.html#ev-c6880bcf99078314",
@@ -681,13 +702,6 @@
       "keywords": ""
     },
     {
-      "title": "Sophrologie",
-      "category": "Événement",
-      "url": "/agenda.html#ev-dcf6ddc526216a1d",
-      "description": "Dates annoncées : 3 décembre 2026.",
-      "keywords": ""
-    },
-    {
       "title": "Gratiferia",
       "category": "Événement",
       "url": "/agenda.html#ev-e92858a1ac8e2476",
@@ -726,6 +740,13 @@
       "title": "Stage de sculpture et modelage d’argile à lodève avec solveig lafitte",
       "category": "Événement",
       "url": "/agenda.html#ev-efdb6a5fac1094d4",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "La magie de noël à lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-f319aba2dae313c7",
       "description": "",
       "keywords": ""
     },

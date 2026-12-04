@@ -2,8 +2,21 @@
   "version": 1,
   "datatourisme": {
     "source": "https://tabular-api.data.gouv.fr/api/resources/2c6023f2-ffce-4c1a-9728-bdc020e463b5/data/",
-    "receivedOn": "2026-12-03",
+    "receivedOn": "2026-12-04",
     "events": [
+      {
+        "Nom_du_POI": "SOIRÉE KARAOKÉ",
+        "Periodes_regroupees": "2026-10-27<->2026-10-27|2026-09-08<->2026-09-08|2026-08-18<->2026-08-18|2027-04-13<->2027-04-13|2026-07-21<->2026-07-21|2026-11-17<->2026-11-17|2027-04-06<->2027-04-06|2027-12-28<->2027-12-28|2026-09-01<->2026-09-01|2027-12-14<->2027-12-14|2027-06-15<->2027-06-15|2026-10-13<->2026-10-13|2027-06-22<->2027-06-22|2027-12-07<->2027-12-07|2027-01-05<->2027-01-05|2026-10-06<->2026-10-06|2027-08-03<->2027-08-03|2027-03-30<->2027-03-30|2027-09-21<->2027-09-21|2027-08-31<->2027-08-31|2027-07-27<->2027-07-27|2027-05-04<->2027-05-04|2027-09-14<->2027-09-14|2026-07-28<->2026-07-28|2026-07-07<->2026-07-07|2027-07-06<->2027-07-06|2026-11-10<->2026-11-10|2026-11-24<->2026-11-24|2026-12-29<->2026-12-29|2027-12-21<->2027-12-21|2027-11-09<->2027-11-09|2027-03-16<->2027-03-16|2026-08-11<->2026-08-11|2026-07-14<->2026-07-14|2026-11-03<->2026-11-03|2027-02-16<->2027-02-16|2027-07-20<->2027-07-20|2026-10-20<->2026-10-20|2026-09-15<->2026-09-15|2027-01-19<->2027-01-19|2027-08-24<->2027-08-24|2026-12-01<->2026-12-01|2027-10-05<->2027-10-05|2027-01-12<->2027-01-12|2027-11-23<->2027-11-23|2027-08-17<->2027-08-17|2026-12-08<->2026-12-08|2027-10-19<->2027-10-19|2027-02-02<->2027-02-02|2026-08-25<->2026-08-25|2027-05-18<->2027-05-18|2026-12-15<->2026-12-15|2027-10-26<->2027-10-26|2027-11-30<->2027-11-30|2027-02-09<->2027-02-09|2027-03-23<->2027-03-23|2027-10-12<->2027-10-12|2026-08-04<->2026-08-04|2027-04-27<->2027-04-27|2027-11-16<->2027-11-16|2027-05-25<->2027-05-25|2027-11-02<->2027-11-02|2027-01-26<->2027-01-26|2027-03-09<->2027-03-09|2027-06-29<->2027-06-29|2027-06-01<->2027-06-01|2027-05-11<->2027-05-11|2027-09-07<->2027-09-07|2026-09-29<->2026-09-29|2027-03-02<->2027-03-02|2026-12-22<->2026-12-22|2027-09-28<->2027-09-28|2027-07-13<->2027-07-13|2027-06-08<->2027-06-08|2027-08-10<->2027-08-10|2026-09-22<->2026-09-22|2026-06-30<->2026-06-30|2027-02-23<->2027-02-23|2027-04-20<->2027-04-20",
+        "Description": "Soirée karaoké au café du Nord au Bousquet d'orb tous les mardis. \nInformations au 04 67 97 90 10",
+        "Adresse_postale": "20 Avenue Lyon-Caen",
+        "Contacts_du_POI": "SOIRÉE KARAOKÉ#|#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/986af3a8-f12c-30fd-bb8d-ccea45d1fc6e",
+        "Code_postal_et_commune": "34260#Le Bousquet-d'Orb",
+        "Latitude": 43.6936098,
+        "Longitude": 3.1651145,
+        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
+        "Date_de_mise_a_jour": "2026-08-23"
+      },
       {
         "Nom_du_POI": "COURS DE GYMNASTIQUE",
         "Periodes_regroupees": "2026-07-21<->2026-07-21|2026-11-17<->2026-11-17|2026-01-27<->2026-01-27|2026-10-13<->2026-10-13|2026-03-03<->2026-03-03|2026-04-21<->2026-04-21|2026-10-06<->2026-10-06|2026-04-28<->2026-04-28|2026-02-03<->2026-02-03|2026-07-07<->2026-07-07|2026-02-17<->2026-02-17|2026-11-10<->2026-11-10|2026-06-16<->2026-06-16|2026-05-26<->2026-05-26|2026-11-24<->2026-11-24|2026-06-23<->2026-06-23|2026-12-29<->2026-12-29|2026-01-20<->2026-01-20|2026-05-19<->2026-05-19|2026-03-17<->2026-03-17|2026-03-24<->2026-03-24|2026-07-14<->2026-07-14|2026-11-03<->2026-11-03|2026-12-01<->2026-12-01|2026-01-06<->2026-01-06|2026-04-07<->2026-04-07|2026-06-02<->2026-06-02|2026-12-08<->2026-12-08|2026-12-15<->2026-12-15|2026-05-12<->2026-05-12|2026-06-09<->2026-06-09|2026-04-14<->2026-04-14|2026-01-13<->2026-01-13|2026-03-10<->2026-03-10|2026-12-22<->2026-12-22|2026-05-05<->2026-05-05|2026-02-24<->2026-02-24|2026-03-31<->2026-03-31|2026-06-30<->2026-06-30|2026-02-10<->2026-02-10",
@@ -18,43 +31,17 @@
         "Date_de_mise_a_jour": "2026-09-28"
       },
       {
-        "Nom_du_POI": "SOPHROLOGIE",
-        "Periodes_regroupees": "2026-12-03<->2026-12-03|2026-11-05<->2026-11-05|2026-10-08<->2026-10-08",
-        "Description": "Venez participer à un cours de sophrologie\nRDV à 17h à la salle polyvalente de Truscas (34260 AVENE), tous les 1er jeudis du mois (hors vacances scolaires). \nParticipation : 8€/personne non adhérente. 5€ pour les adhérents qui ne pratiquent pas la gym.\nGratuit pour les adhérents qui pratiquent la gym\nPortez des vêtements confort + eau \nInformations au 06 78 01 08 51 ou 06 25 50 73 28",
-        "Adresse_postale": "Hameau de Truscas",
-        "Contacts_du_POI": "#|SOPHROLOGIE#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/6c342319-b28e-380b-ad52-f12341fe99d3",
+        "Nom_du_POI": "APRÈS MIDI JEUX DE SOCIÉTÉ",
+        "Periodes_regroupees": "2026-09-15<->2026-09-15|2026-08-18<->2026-08-18|2026-11-03<->2026-11-03|2026-10-06<->2026-10-06|2026-10-20<->2026-10-20|2026-12-01<->2026-12-01|2026-07-07<->2026-07-07|2026-11-17<->2026-11-17|2026-09-01<->2026-09-01|2026-12-15<->2026-12-15|2026-07-21<->2026-07-21|2026-08-04<->2026-08-04",
+        "Description": "RDV salle polyvalente d'Avène\nJeux de société - entrée libre\nOrganisé par le Foyer Rural d'Avène",
+        "Adresse_postale": "69 Quai des Tanneries",
+        "Contacts_du_POI": "#|APRÈS MIDI JEUX DE SOCIÉTÉ#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/89597154-3ca1-340e-a295-5abea50ab0cd",
         "Code_postal_et_commune": "34260#Avène",
-        "Latitude": 43.6910175,
-        "Longitude": 3.1177555,
+        "Latitude": 43.7577287,
+        "Longitude": 3.1018263,
         "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-10-02"
-      },
-      {
-        "Nom_du_POI": "SOIRÉE KARAOKÉ",
-        "Periodes_regroupees": "2027-11-23<->2027-11-23|2027-08-17<->2027-08-17|2026-12-08<->2026-12-08|2027-10-19<->2027-10-19|2027-02-02<->2027-02-02|2026-08-25<->2026-08-25|2027-05-18<->2027-05-18|2026-12-15<->2026-12-15|2027-10-26<->2027-10-26|2027-11-30<->2027-11-30|2027-02-09<->2027-02-09|2027-03-23<->2027-03-23|2027-10-12<->2027-10-12|2026-08-04<->2026-08-04|2027-04-27<->2027-04-27|2027-11-16<->2027-11-16|2027-05-25<->2027-05-25|2027-11-02<->2027-11-02|2027-01-26<->2027-01-26|2027-03-09<->2027-03-09|2027-06-29<->2027-06-29|2027-06-01<->2027-06-01|2027-05-11<->2027-05-11|2027-09-07<->2027-09-07|2026-09-29<->2026-09-29|2027-03-02<->2027-03-02|2026-12-22<->2026-12-22|2027-09-28<->2027-09-28|2027-07-13<->2027-07-13|2027-06-08<->2027-06-08|2027-08-10<->2027-08-10|2026-09-22<->2026-09-22|2026-06-30<->2026-06-30|2027-02-23<->2027-02-23|2027-04-20<->2027-04-20|2026-10-27<->2026-10-27|2026-09-08<->2026-09-08|2026-08-18<->2026-08-18|2027-04-13<->2027-04-13|2026-07-21<->2026-07-21|2026-11-17<->2026-11-17|2027-04-06<->2027-04-06|2027-12-28<->2027-12-28|2026-09-01<->2026-09-01|2027-12-14<->2027-12-14|2027-06-15<->2027-06-15|2026-10-13<->2026-10-13|2027-06-22<->2027-06-22|2027-12-07<->2027-12-07|2027-01-05<->2027-01-05|2026-10-06<->2026-10-06|2027-08-03<->2027-08-03|2027-03-30<->2027-03-30|2027-09-21<->2027-09-21|2027-08-31<->2027-08-31|2027-07-27<->2027-07-27|2027-05-04<->2027-05-04|2027-09-14<->2027-09-14|2026-07-28<->2026-07-28|2026-07-07<->2026-07-07|2027-07-06<->2027-07-06|2026-11-10<->2026-11-10|2026-11-24<->2026-11-24|2026-12-29<->2026-12-29|2027-12-21<->2027-12-21|2027-11-09<->2027-11-09|2027-03-16<->2027-03-16|2026-08-11<->2026-08-11|2026-07-14<->2026-07-14|2026-11-03<->2026-11-03|2027-02-16<->2027-02-16|2027-07-20<->2027-07-20|2026-10-20<->2026-10-20|2026-09-15<->2026-09-15|2027-01-19<->2027-01-19|2027-08-24<->2027-08-24|2026-12-01<->2026-12-01|2027-10-05<->2027-10-05|2027-01-12<->2027-01-12",
-        "Description": "Soirée karaoké au café du Nord au Bousquet d'orb tous les mardis. \nInformations au 04 67 97 90 10",
-        "Adresse_postale": "20 Avenue Lyon-Caen",
-        "Contacts_du_POI": "SOIRÉE KARAOKÉ#|#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/986af3a8-f12c-30fd-bb8d-ccea45d1fc6e",
-        "Code_postal_et_commune": "34260#Le Bousquet-d'Orb",
-        "Latitude": 43.6936098,
-        "Longitude": 3.1651145,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-08-23"
-      },
-      {
-        "Nom_du_POI": "VOYAGES SONORES, GONGS, BOLS CHANTANTS, DIDGERIDOOS",
-        "Periodes_regroupees": "2026-11-25<->2026-11-25|2027-01-13<->2027-01-13|2027-05-12<->2027-05-12|2027-02-10<->2027-02-10|2027-05-19<->2027-05-19|2027-06-09<->2027-06-09|2027-01-20<->2027-01-20|2027-02-24<->2027-02-24|2026-09-30<->2026-09-30|2027-05-26<->2027-05-26|2027-03-03<->2027-03-03|2026-12-23<->2026-12-23|2026-09-02<->2026-09-02|2027-03-10<->2027-03-10|2027-01-06<->2027-01-06|2026-10-14<->2026-10-14|2027-04-07<->2027-04-07|2027-03-17<->2027-03-17|2026-10-07<->2026-10-07|2027-05-05<->2027-05-05|2026-11-04<->2026-11-04|2027-02-17<->2027-02-17|2027-06-30<->2027-06-30|2027-02-03<->2027-02-03|2027-01-27<->2027-01-27|2027-04-21<->2027-04-21|2026-10-28<->2026-10-28|2027-06-02<->2027-06-02|2026-09-09<->2026-09-09|2026-12-09<->2026-12-09|2026-09-16<->2026-09-16|2026-12-02<->2026-12-02|2027-06-23<->2027-06-23|2026-10-21<->2026-10-21|2027-04-14<->2027-04-14|2026-09-23<->2026-09-23|2026-11-11<->2026-11-11|2027-03-31<->2027-03-31|2027-06-16<->2027-06-16|2026-12-16<->2026-12-16|2026-11-18<->2026-11-18|2026-12-30<->2026-12-30|2027-03-24<->2027-03-24|2027-04-28<->2027-04-28",
-        "Description": "Serge Scherrer vous propose des voyages sonores, accompagnés de gongs,de bols tibétains, de flutes, de tambour, de guimbarde ... et autres instruments du monde. \nUn voyage au coeur de vos ressentis et du son, dans un lieu exceptionnel : un Zome .",
-        "Adresse_postale": "Brès",
-        "Contacts_du_POI": "#|VOYAGES SONORES, GONGS, BOLS CHANTANTS, DIDGERIDOOS#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/c3259fc3-5259-3f00-ab0b-4148297ce8d7",
-        "Code_postal_et_commune": "34260#Avène",
-        "Latitude": 43.763599,
-        "Longitude": 3.109619,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-09-09"
+        "Date_de_mise_a_jour": "2026-12-02"
       },
       {
         "Nom_du_POI": "RÉVEILLON DE LA SAINT SYLVESTRE",
@@ -70,17 +57,30 @@
         "Date_de_mise_a_jour": "2026-12-01"
       },
       {
-        "Nom_du_POI": "APRÈS MIDI JEUX DE SOCIÉTÉ",
-        "Periodes_regroupees": "2026-09-15<->2026-09-15|2026-08-18<->2026-08-18|2026-11-03<->2026-11-03|2026-10-06<->2026-10-06|2026-10-20<->2026-10-20|2026-12-01<->2026-12-01|2026-07-07<->2026-07-07|2026-11-17<->2026-11-17|2026-09-01<->2026-09-01|2026-12-15<->2026-12-15|2026-07-21<->2026-07-21|2026-08-04<->2026-08-04",
-        "Description": "RDV salle polyvalente d'Avène\nJeux de société - entrée libre\nOrganisé par le Foyer Rural d'Avène",
-        "Adresse_postale": "69 Quai des Tanneries",
-        "Contacts_du_POI": "#|APRÈS MIDI JEUX DE SOCIÉTÉ#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/89597154-3ca1-340e-a295-5abea50ab0cd",
+        "Nom_du_POI": "VOYAGES SONORES, GONGS, BOLS CHANTANTS, DIDGERIDOOS",
+        "Periodes_regroupees": "2026-11-25<->2026-11-25|2027-01-13<->2027-01-13|2027-05-12<->2027-05-12|2027-02-10<->2027-02-10|2027-05-19<->2027-05-19|2027-06-09<->2027-06-09|2027-01-20<->2027-01-20|2027-02-24<->2027-02-24|2026-09-30<->2026-09-30|2027-05-26<->2027-05-26|2027-03-03<->2027-03-03|2026-12-23<->2026-12-23|2026-09-02<->2026-09-02|2027-03-10<->2027-03-10|2027-01-06<->2027-01-06|2026-10-14<->2026-10-14|2027-04-07<->2027-04-07|2027-03-17<->2027-03-17|2026-10-07<->2026-10-07|2027-05-05<->2027-05-05|2026-11-04<->2026-11-04|2027-02-17<->2027-02-17|2027-06-30<->2027-06-30|2027-02-03<->2027-02-03|2027-01-27<->2027-01-27|2027-04-21<->2027-04-21|2026-10-28<->2026-10-28|2027-06-02<->2027-06-02|2026-09-09<->2026-09-09|2026-12-09<->2026-12-09|2026-09-16<->2026-09-16|2026-12-02<->2026-12-02|2027-06-23<->2027-06-23|2026-10-21<->2026-10-21|2027-04-14<->2027-04-14|2026-09-23<->2026-09-23|2026-11-11<->2026-11-11|2027-03-31<->2027-03-31|2027-06-16<->2027-06-16|2026-12-16<->2026-12-16|2026-11-18<->2026-11-18|2026-12-30<->2026-12-30|2027-03-24<->2027-03-24|2027-04-28<->2027-04-28",
+        "Description": "Serge Scherrer vous propose des voyages sonores, accompagnés de gongs,de bols tibétains, de flutes, de tambour, de guimbarde ... et autres instruments du monde. \nUn voyage au coeur de vos ressentis et du son, dans un lieu exceptionnel : un Zome .",
+        "Adresse_postale": "Brès",
+        "Contacts_du_POI": "#|VOYAGES SONORES, GONGS, BOLS CHANTANTS, DIDGERIDOOS#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/c3259fc3-5259-3f00-ab0b-4148297ce8d7",
         "Code_postal_et_commune": "34260#Avène",
-        "Latitude": 43.7577287,
-        "Longitude": 3.1018263,
+        "Latitude": 43.763599,
+        "Longitude": 3.109619,
         "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-12-02"
+        "Date_de_mise_a_jour": "2026-09-09"
+      },
+      {
+        "Nom_du_POI": "PROJECTION DU FILM \" NAÏS DE MARCEL PAGNOL \"",
+        "Periodes_regroupees": "2026-12-13<->2026-12-13",
+        "Description": "Venez profiter d'un moment convivial autour de la projection d'un film. \nRDV à la salle polyvalente du village d'Avène à 17h. \nInformations au 04 67 23 43 38  ou 06 78 01 08 51.",
+        "Adresse_postale": "67 Quai des Tanneries",
+        "Contacts_du_POI": "#|PROJECTION DU FILM \" NAÏS DE MARCEL PAGNOL \"#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/a4d616d9-3b1f-3fea-a6fa-e9cdfe3488ed",
+        "Code_postal_et_commune": "34260#Avène",
+        "Latitude": 43.7577,
+        "Longitude": 3.10165,
+        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
+        "Date_de_mise_a_jour": "2026-05-29"
       },
       {
         "Nom_du_POI": "STILL LIFE WITH POMEGRANATES",
@@ -109,58 +109,6 @@
         "Date_de_mise_a_jour": "2026-11-27"
       },
       {
-        "Nom_du_POI": "PROJECTION DU FILM \" NAÏS DE MARCEL PAGNOL \"",
-        "Periodes_regroupees": "2026-12-13<->2026-12-13",
-        "Description": "Venez profiter d'un moment convivial autour de la projection d'un film. \nRDV à la salle polyvalente du village d'Avène à 17h. \nInformations au 04 67 23 43 38  ou 06 78 01 08 51.",
-        "Adresse_postale": "67 Quai des Tanneries",
-        "Contacts_du_POI": "#|PROJECTION DU FILM \" NAÏS DE MARCEL PAGNOL \"#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/a4d616d9-3b1f-3fea-a6fa-e9cdfe3488ed",
-        "Code_postal_et_commune": "34260#Avène",
-        "Latitude": 43.7577,
-        "Longitude": 3.10165,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-05-29"
-      },
-      {
-        "Nom_du_POI": "ATELIER \"APPRENEZ À VOUS SOIGNER NATURELLEMENT\"",
-        "Periodes_regroupees": "2027-01-19<->2027-01-19|2026-12-15<->2026-12-15",
-        "Description": "Atelier \"Apprenez à vous soigner naturellement\" de 10h à 12h30\nà l'espace bien être 9 bis route du lac\napprendre à se soigner avec des méthodes naturelles : naturopathie, phytothérapie, huiles essentielles, acupression, médecine traditionnelle chinoise\nAvec Edith Rolland (praticienne Shiatsu) et Virginie Dieudé (naturopathe-aromatologue)\nTarif : 15€\nRéservation : 06 77 88 22 37 / 06 18 41 35 44",
-        "Adresse_postale": "9 Bis Avenue du Lac",
-        "Contacts_du_POI": "#|ATELIER \"APPRENEZ À VOUS SOIGNER NATURELLEMENT\"#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/51a90b51-ecae-3162-b878-8893b0e2ae58",
-        "Code_postal_et_commune": "34260#Ceilhes-et-Rocozels",
-        "Latitude": 43.8030009,
-        "Longitude": 3.110163,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-11-25"
-      },
-      {
-        "Nom_du_POI": "SORTIE NATURE : LA RIVIÈRE ET SA FORÊT",
-        "Periodes_regroupees": "2026-12-06<->2026-12-06",
-        "Description": "Sortie nature : La rivière et sa forêt le dimanche 6 décembre 2026 de 10h à 12h30 \nDans le cadre des observatoires citoyens des cours d'eau. \nDécouvrez les liens qui unissent ces deux milieux. \nRDV sur le parking du lac le Bouloc. \nGRATUIT - réservation conseillée au  07 71 27 79 33",
-        "Adresse_postale": "Avenue du Lac",
-        "Contacts_du_POI": "SORTIE NATURE : LA RIVIÈRE ET SA FORÊT#|#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/ed57f03d-37ba-368c-b8d6-f30db6c24239",
-        "Code_postal_et_commune": "34260#Ceilhes-et-Rocozels",
-        "Latitude": 43.8031991,
-        "Longitude": 3.1058721,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-11-25"
-      },
-      {
-        "Nom_du_POI": "REPAS SPECTACLE DE LA SAINTE BARBE",
-        "Periodes_regroupees": "2026-12-04<->2026-12-04",
-        "Description": "Vendredi 4 décembre à 12h salle Marcel Roux\nRepas de la Sainte Barbe organisé par l'Amicale des retraités du Bousquet d'Orb\nKir de bienvenue \nSalade gourmande, pain d'épice, pérail tiède\nGardiane boeuf Aubrac au vin de Millau, riz/légumes\nMoelleux chocolat, crème fouettée\nPain, café, vin\n\nSpectacle de la troupe \"Kapucine\"\nTarif : 30€ adhérent / 35€ non adhérent\nInscription au 06 81 37 96 64",
-        "Adresse_postale": "3 Chemin du Stade",
-        "Contacts_du_POI": "#|REPAS SPECTACLE DE LA SAINTE BARBE#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/2254215e-1c4d-32be-a83b-1052775660a5",
-        "Code_postal_et_commune": "34260#Le Bousquet-d'Orb",
-        "Latitude": 43.6947845,
-        "Longitude": 3.1666463,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-11-25"
-      },
-      {
         "Nom_du_POI": "JOURNÉE MEXICAINE : DÉJEUNER ET LOTO",
         "Periodes_regroupees": "2026-12-08<->2026-12-08",
         "Description": "Mardi 8 décembre salle Marcel Roux\n\n11h45 : Apéritif exotique et repas mexicain\nTi-punch rhum, fruits frais, amuse-bouche\nChili con carne\nFromage\nDessert café gourmand\nvin rouge et rosé\n\n14h: super loto (12 parties)\n\nInfo au 06 81 37 96 64",
@@ -187,6 +135,32 @@
         "Date_de_mise_a_jour": "2026-11-25"
       },
       {
+        "Nom_du_POI": "REPAS SPECTACLE DE LA SAINTE BARBE",
+        "Periodes_regroupees": "2026-12-04<->2026-12-04",
+        "Description": "Vendredi 4 décembre à 12h salle Marcel Roux\nRepas de la Sainte Barbe organisé par l'Amicale des retraités du Bousquet d'Orb\nKir de bienvenue \nSalade gourmande, pain d'épice, pérail tiède\nGardiane boeuf Aubrac au vin de Millau, riz/légumes\nMoelleux chocolat, crème fouettée\nPain, café, vin\n\nSpectacle de la troupe \"Kapucine\"\nTarif : 30€ adhérent / 35€ non adhérent\nInscription au 06 81 37 96 64",
+        "Adresse_postale": "3 Chemin du Stade",
+        "Contacts_du_POI": "#|REPAS SPECTACLE DE LA SAINTE BARBE#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/2254215e-1c4d-32be-a83b-1052775660a5",
+        "Code_postal_et_commune": "34260#Le Bousquet-d'Orb",
+        "Latitude": 43.6947845,
+        "Longitude": 3.1666463,
+        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
+        "Date_de_mise_a_jour": "2026-11-25"
+      },
+      {
+        "Nom_du_POI": "ATELIER \"APPRENEZ À VOUS SOIGNER NATURELLEMENT\"",
+        "Periodes_regroupees": "2027-01-19<->2027-01-19|2026-12-15<->2026-12-15",
+        "Description": "Atelier \"Apprenez à vous soigner naturellement\" de 10h à 12h30\nà l'espace bien être 9 bis route du lac\napprendre à se soigner avec des méthodes naturelles : naturopathie, phytothérapie, huiles essentielles, acupression, médecine traditionnelle chinoise\nAvec Edith Rolland (praticienne Shiatsu) et Virginie Dieudé (naturopathe-aromatologue)\nTarif : 15€\nRéservation : 06 77 88 22 37 / 06 18 41 35 44",
+        "Adresse_postale": "9 Bis Avenue du Lac",
+        "Contacts_du_POI": "#|ATELIER \"APPRENEZ À VOUS SOIGNER NATURELLEMENT\"#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/51a90b51-ecae-3162-b878-8893b0e2ae58",
+        "Code_postal_et_commune": "34260#Ceilhes-et-Rocozels",
+        "Latitude": 43.8030009,
+        "Longitude": 3.110163,
+        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
+        "Date_de_mise_a_jour": "2026-11-25"
+      },
+      {
         "Nom_du_POI": "REPAS ET SOIRÉE ANIMÉE DE NOËL AVEC LINE 7",
         "Periodes_regroupees": "2026-12-18<->2026-12-18",
         "Description": "Soirée de Noël à Avène proposée par le Comité des Fêtes en collaboration avec la commune \n19h30 au plateau Sportif pour le feu d'artifice \n20h30  à la salle polyvalente pour l'apéritif de Noël\n21h à la salle polyvalente pour le repas de Noël et sa soirée animée par LINE 7\n27€/adhérent / 30€/non adhérent \nInscription avant le 10 12 au 06 18 54 42 04",
@@ -198,6 +172,19 @@
         "Longitude": 3.09923,
         "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
         "Date_de_mise_a_jour": "2026-11-29"
+      },
+      {
+        "Nom_du_POI": "SORTIE NATURE : LA RIVIÈRE ET SA FORÊT",
+        "Periodes_regroupees": "2026-12-06<->2026-12-06",
+        "Description": "Sortie nature : La rivière et sa forêt le dimanche 6 décembre 2026 de 10h à 12h30 \nDans le cadre des observatoires citoyens des cours d'eau. \nDécouvrez les liens qui unissent ces deux milieux. \nRDV sur le parking du lac le Bouloc. \nGRATUIT - réservation conseillée au  07 71 27 79 33",
+        "Adresse_postale": "Avenue du Lac",
+        "Contacts_du_POI": "#|SORTIE NATURE : LA RIVIÈRE ET SA FORÊT#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/ed57f03d-37ba-368c-b8d6-f30db6c24239",
+        "Code_postal_et_commune": "34260#Ceilhes-et-Rocozels",
+        "Latitude": 43.8031991,
+        "Longitude": 3.1058721,
+        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
+        "Date_de_mise_a_jour": "2026-11-25"
       },
       {
         "Nom_du_POI": "FEU D'ARTIFICE ET APÉRITIF DE NOËL",
@@ -239,19 +226,6 @@
         "Date_de_mise_a_jour": "2026-11-15"
       },
       {
-        "Nom_du_POI": "MARCHÉ DE NOËL",
-        "Periodes_regroupees": "2026-12-06<->2026-12-06",
-        "Description": "Marché de Noël à Camplong\nLe dimanche 6 décembre 2026, rendez-vous à la salle des écoles de Camplong pour le Marché de Noël, de 9 h à 17 h.\n\nRestauration et buvette sur place.\nRéservation : lespaze@mailo.com\nRenseignements : 06 58 39 26 61.",
-        "Adresse_postale": null,
-        "Contacts_du_POI": "MARCHÉ DE NOËL#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/dfbfd866-59ab-3680-939d-fc7a8e2fb541",
-        "Code_postal_et_commune": "34260#Camplong",
-        "Latitude": 43.6726,
-        "Longitude": 3.11844,
-        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
-        "Date_de_mise_a_jour": "2026-11-07"
-      },
-      {
         "Nom_du_POI": "CERCLE DE LECTURE",
         "Periodes_regroupees": "2026-06-11<->2026-06-11|2026-10-08<->2026-10-08|2026-11-12<->2026-11-12|2026-12-10<->2026-12-10|2026-09-10<->2026-09-10",
         "Description": "Cercle de lecture organisé par le Foyer Rural d'Avène\nChaque 2ème jeudi du mois - salle polyvalente de Truscas\nEntrée libre",
@@ -265,38 +239,51 @@
         "Date_de_mise_a_jour": "2026-09-24"
       },
       {
+        "Nom_du_POI": "MARCHÉ DE NOËL",
+        "Periodes_regroupees": "2026-12-06<->2026-12-06",
+        "Description": "Marché de Noël à Camplong\nLe dimanche 6 décembre 2026, rendez-vous à la salle des écoles de Camplong pour le Marché de Noël, de 9 h à 17 h.\n\nRestauration et buvette sur place.\nRéservation : lespaze@mailo.com\nRenseignements : 06 58 39 26 61.",
+        "Adresse_postale": null,
+        "Contacts_du_POI": "MARCHÉ DE NOËL#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/dfbfd866-59ab-3680-939d-fc7a8e2fb541",
+        "Code_postal_et_commune": "34260#Camplong",
+        "Latitude": 43.6726,
+        "Longitude": 3.11844,
+        "Createur_de_la_donnee": "34 - OFFICE DE TOURISME DU GRAND ORB",
+        "Date_de_mise_a_jour": "2026-11-07"
+      },
+      {
+        "Nom_du_POI": "« FAITES UN VOEU »",
+        "Periodes_regroupees": "2026-12-29<->2026-12-29",
+        "Description": "Depuis la nuit des temps, les hommes et les femmes font un vœu lorsqu’une étoile fend le ciel. Et vous, quel vœu souhaitez-vous confier à l’Univers ?",
+        "Adresse_postale": "place francis Morand",
+        "Contacts_du_POI": "#|« FAITES UN VOEU »#https://www.museedelodeve.fr/",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/3bbbc13f-b843-3a93-b82e-c8201387cead",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.7317915,
+        "Longitude": 3.3167155,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-12-02"
+      },
+      {
+        "Nom_du_POI": "ESCAPE GAME : URGENCE PALÉO ADULTE",
+        "Periodes_regroupees": "2026-12-24<->2026-12-24|2026-12-31<->2026-12-31",
+        "Description": "Adulte à partir de 15 ans. Le chantier pour la construction d’une nouvelle salle des fêtes est prêt, les engins sont en place et les travaux doivent commencer d’un instant à l’autre.",
+        "Adresse_postale": "Square Georges Auric",
+        "Contacts_du_POI": "#https://boutique.museedelodeve.fr/fr/produit/escape-game-urgence-pal-o-adulte|ESCAPE GAME : URGENCE PALÉO ADULTE#http://www.museedelodeve.fr/",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/3d52939b-43f5-3be8-9380-aaaa0943ecb0",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.7318202,
+        "Longitude": 3.31996709,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-11-15"
+      },
+      {
         "Nom_du_POI": "VISITE GUIDÉE 1ER DIMANCHE DU MOIS \"MÉTÉORITES ENTRE CIEL ET TERRE\"",
         "Periodes_regroupees": "2027-07-04<->2027-07-04|2027-03-07<->2027-03-07|2027-05-02<->2027-05-02|2027-06-06<->2027-06-06|2027-04-04<->2027-04-04|2026-12-06<->2026-12-06|2027-08-01<->2027-08-01|2027-01-03<->2027-01-03|2027-02-07<->2027-02-07",
         "Description": "Une initiation au monde fascinant des météorites",
         "Adresse_postale": "Square Georges Auric",
         "Contacts_du_POI": "#https://boutique.museedelodeve.fr/billetterie/entrees-visites-guidees-animations-ateliers/visite-guidee-1er-dimanche-du-mois|VISITE GUIDÉE 1ER DIMANCHE DU MOIS \"MÉTÉORITES ENTRE CIEL ET TERRE\"#https://www.museedelodeve.fr/",
         "URI_ID_du_POI": "https://data.datatourisme.fr/32/b517c2e0-7654-3066-b9e8-1ddae375fa99",
-        "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.731747,
-        "Longitude": 3.31994559,
-        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-11-13"
-      },
-      {
-        "Nom_du_POI": "LA VISITE DU PASSIONNÉ",
-        "Periodes_regroupees": "2026-12-29<->2026-12-29|2026-12-22<->2026-12-22",
-        "Description": "Visite de haut vol par un passionné de météorites pour un public aguerri",
-        "Adresse_postale": "Square Georges Auric",
-        "Contacts_du_POI": "LA VISITE DU PASSIONNÉ#http://www.museedelodeve.fr/|#https://boutique.museedelodeve.fr/fr/produit/lecture",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/d412d4b1-d469-3232-901e-6a16b8d409dd",
-        "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7315124,
-        "Longitude": 3.3199439,
-        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-11-27"
-      },
-      {
-        "Nom_du_POI": "VISITE GUIDÉE FAMILLE 1ER DIMANCHE DU MOIS",
-        "Periodes_regroupees": "2027-01-03<->2027-01-03|2027-02-07<->2027-02-07",
-        "Description": "Dès 7 ans - Une visite atelier pour (presque) tout savoir sur les météorites",
-        "Adresse_postale": "Square Georges Auric",
-        "Contacts_du_POI": "#https://boutique.museedelodeve.fr/billetterie/entrees-visites-guidees-animations-ateliers/visite-guidee-famille-1er-dimanche-du-mois|VISITE GUIDÉE FAMILLE 1ER DIMANCHE DU MOIS#https://www.museedelodeve.fr/",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/2144de19-58e7-3c87-bc28-a683a4d51e7c",
         "Code_postal_et_commune": "34700#Lodève",
         "Latitude": 43.731747,
         "Longitude": 3.31994559,
@@ -330,12 +317,25 @@
         "Date_de_mise_a_jour": "2026-11-27"
       },
       {
-        "Nom_du_POI": "ESCAPE GAME : URGENCE PALÉO ADULTE",
-        "Periodes_regroupees": "2026-12-24<->2026-12-24|2026-12-31<->2026-12-31",
-        "Description": "Adulte à partir de 15 ans. Le chantier pour la construction d’une nouvelle salle des fêtes est prêt, les engins sont en place et les travaux doivent commencer d’un instant à l’autre.",
+        "Nom_du_POI": "LA VISITE DU PASSIONNÉ",
+        "Periodes_regroupees": "2026-12-29<->2026-12-29|2026-12-22<->2026-12-22",
+        "Description": "Visite de haut vol par un passionné de météorites pour un public aguerri",
         "Adresse_postale": "Square Georges Auric",
-        "Contacts_du_POI": "#https://boutique.museedelodeve.fr/fr/produit/escape-game-urgence-pal-o-adulte|ESCAPE GAME : URGENCE PALÉO ADULTE#http://www.museedelodeve.fr/",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/3d52939b-43f5-3be8-9380-aaaa0943ecb0",
+        "Contacts_du_POI": "LA VISITE DU PASSIONNÉ#http://www.museedelodeve.fr/|#https://boutique.museedelodeve.fr/fr/produit/lecture",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/d412d4b1-d469-3232-901e-6a16b8d409dd",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.7315124,
+        "Longitude": 3.3199439,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-11-27"
+      },
+      {
+        "Nom_du_POI": "LA GRANDE EXPÉRIENCE DU PROFESSEUR RAFOUH",
+        "Periodes_regroupees": "2027-02-18<->2027-02-18|2027-02-11<->2027-02-11|2027-02-16<->2027-02-16|2027-02-09<->2027-02-09|2026-12-22<->2026-12-22|2026-12-23<->2026-12-23",
+        "Description": "Dès 6ans – Une visite décalée à vivre en famille en compagnie du professeur Rafouh",
+        "Adresse_postale": "Square Georges Auric",
+        "Contacts_du_POI": "LA GRANDE EXPÉRIENCE DU PROFESSEUR RAFOUH#http://www.museedelodeve.fr/|#https://boutique.museedelodeve.fr/fr/produit/la-grande-experience",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/7a3102bc-f08e-351b-93ab-394044f3a843",
         "Code_postal_et_commune": "34700#Lodève",
         "Latitude": 43.7318202,
         "Longitude": 3.31996709,
@@ -356,17 +356,17 @@
         "Date_de_mise_a_jour": "2026-11-17"
       },
       {
-        "Nom_du_POI": "LA GRANDE EXPÉRIENCE DU PROFESSEUR RAFOUH",
-        "Periodes_regroupees": "2027-02-18<->2027-02-18|2027-02-11<->2027-02-11|2027-02-16<->2027-02-16|2027-02-09<->2027-02-09|2026-12-22<->2026-12-22|2026-12-23<->2026-12-23",
-        "Description": "Dès 6ans – Une visite décalée à vivre en famille en compagnie du professeur Rafouh",
+        "Nom_du_POI": "VISITE GUIDÉE FAMILLE 1ER DIMANCHE DU MOIS",
+        "Periodes_regroupees": "2027-01-03<->2027-01-03|2027-02-07<->2027-02-07",
+        "Description": "Dès 7 ans - Une visite atelier pour (presque) tout savoir sur les météorites",
         "Adresse_postale": "Square Georges Auric",
-        "Contacts_du_POI": "LA GRANDE EXPÉRIENCE DU PROFESSEUR RAFOUH#http://www.museedelodeve.fr/|#https://boutique.museedelodeve.fr/fr/produit/la-grande-experience",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/7a3102bc-f08e-351b-93ab-394044f3a843",
+        "Contacts_du_POI": "#https://boutique.museedelodeve.fr/billetterie/entrees-visites-guidees-animations-ateliers/visite-guidee-famille-1er-dimanche-du-mois|VISITE GUIDÉE FAMILLE 1ER DIMANCHE DU MOIS#https://www.museedelodeve.fr/",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/2144de19-58e7-3c87-bc28-a683a4d51e7c",
         "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7318202,
-        "Longitude": 3.31996709,
+        "Latitude": 43.731747,
+        "Longitude": 3.31994559,
         "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-11-15"
+        "Date_de_mise_a_jour": "2026-11-13"
       },
       {
         "Nom_du_POI": "ESCAPE GAME : URGENCE PALÉO FAMILLE",
@@ -408,19 +408,6 @@
         "Date_de_mise_a_jour": "2026-09-16"
       },
       {
-        "Nom_du_POI": "« FAITES UN VOEU »",
-        "Periodes_regroupees": "2026-12-29<->2026-12-29",
-        "Description": "Depuis la nuit des temps, les hommes et les femmes font un vœu lorsqu’une étoile fend le ciel. Et vous, quel vœu souhaitez-vous confier à l’Univers ?",
-        "Adresse_postale": "place francis Morand",
-        "Contacts_du_POI": "#|« FAITES UN VOEU »#https://www.museedelodeve.fr/",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/3bbbc13f-b843-3a93-b82e-c8201387cead",
-        "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7317915,
-        "Longitude": 3.3167155,
-        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-12-02"
-      },
-      {
         "Nom_du_POI": "ANOUCK MANZONI, ANAGOGIE - MUSÉE DE LODÈVE",
         "Periodes_regroupees": "2026-09-19<->2027-01-03",
         "Description": "Anouck Manzoni est l'invité du musée de Lodève cet automne. Ses œuvres trouvent une résonance singulière avec les collections de géologie et paléontologie du Musée de Lodève.",
@@ -460,6 +447,32 @@
         "Date_de_mise_a_jour": "2026-11-19"
       },
       {
+        "Nom_du_POI": "BROCANTE  - VIDE-GRENIER DE LODÈVE",
+        "Periodes_regroupees": "2026-06-07<->2026-06-07|2027-01-24<->2027-01-24|2026-08-02<->2026-08-02|2026-03-08<->2026-03-08|2027-11-21<->2027-11-21|2027-06-13<->2027-06-13|2027-05-16<->2027-05-16|2026-06-28<->2026-06-28|2026-02-08<->2026-02-08|2027-10-10<->2027-10-10|2027-03-21<->2027-03-21|2027-07-04<->2027-07-04|2026-10-11<->2026-10-11|2027-05-23<->2027-05-23|2026-12-20<->2026-12-20|2026-12-13<->2026-12-13|2026-11-15<->2026-11-15|2027-03-28<->2027-03-28|2027-04-18<->2027-04-18|2027-11-28<->2027-11-28|2026-08-30<->2026-08-30|2026-04-05<->2026-04-05|2027-12-19<->2027-12-19|2027-04-25<->2027-04-25|2026-09-27<->2026-09-27|2026-02-22<->2026-02-22|2026-03-15<->2026-03-15|2026-03-01<->2026-03-01|2026-05-10<->2026-05-10|2026-05-17<->2026-05-17|2027-07-18<->2027-07-18|2026-06-14<->2026-06-14|2027-09-12<->2027-09-12|2027-10-03<->2027-10-03|2027-03-14<->2027-03-14|2027-03-07<->2027-03-07|2027-05-02<->2027-05-02|2027-10-24<->2027-10-24|2027-06-06<->2027-06-06|2026-11-08<->2026-11-08|2027-05-30<->2027-05-30|2027-04-04<->2027-04-04|2026-09-13<->2026-09-13|2027-10-17<->2027-10-17|2026-12-27<->2026-12-27|2026-03-22<->2026-03-22|2026-08-23<->2026-08-23|2027-11-14<->2027-11-14|2026-04-12<->2026-04-12|2026-04-19<->2026-04-19|2026-05-03<->2026-05-03|2027-10-31<->2027-10-31|2026-12-06<->2026-12-06|2027-02-14<->2027-02-14|2026-07-19<->2026-07-19|2026-07-26<->2026-07-26|2027-07-11<->2027-07-11|2026-02-01<->2026-02-01|2027-11-07<->2027-11-07|2026-06-21<->2026-06-21|2026-10-25<->2026-10-25|2027-12-12<->2027-12-12|2027-09-19<->2027-09-19|2026-11-29<->2026-11-29|2027-02-21<->2027-02-21|2027-08-01<->2027-08-01|2027-05-09<->2027-05-09|2026-07-05<->2026-07-05|2026-04-26<->2026-04-26|2026-01-11<->2026-01-11|2027-01-17<->2027-01-17|2027-12-05<->2027-12-05|2027-08-29<->2027-08-29|2027-06-27<->2027-06-27|2027-07-25<->2027-07-25|2026-08-09<->2026-08-09|2027-08-08<->2027-08-08|2027-06-20<->2027-06-20|2027-01-03<->2027-01-03|2026-02-15<->2026-02-15|2026-11-22<->2026-11-22|2026-08-16<->2026-08-16|2026-01-18<->2026-01-18|2026-09-06<->2026-09-06|2026-05-31<->2026-05-31|2027-09-05<->2027-09-05|2027-08-22<->2027-08-22|2027-08-15<->2027-08-15|2027-09-26<->2027-09-26|2026-01-04<->2026-01-04|2027-01-31<->2027-01-31|2027-12-26<->2027-12-26|2026-05-24<->2026-05-24|2026-11-01<->2026-11-01|2027-02-28<->2027-02-28|2026-10-04<->2026-10-04|2027-04-11<->2027-04-11|2026-10-18<->2026-10-18|2027-01-10<->2027-01-10|2027-02-07<->2027-02-07|2026-09-20<->2026-09-20|2026-03-29<->2026-03-29|2026-01-25<->2026-01-25|2026-07-12<->2026-07-12",
+        "Description": "Les Brocs’Arts de Lodève tous les dimanches matins sur le parking de la sous-préfecture dans le secteur des allées de Verdun-esplanade à Lodève.",
+        "Adresse_postale": "Place de la République",
+        "Contacts_du_POI": "BROCANTE  - VIDE-GRENIER DE LODÈVE#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/efdaa54c-007f-3610-a59c-035157b11d95",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.73304,
+        "Longitude": 3.31894,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-03-11"
+      },
+      {
+        "Nom_du_POI": "ANIMATIONS A LA MÉDIATHÈQUE",
+        "Periodes_regroupees": "2026-01-01<->2026-12-31",
+        "Description": "Le pôle culturel - Médiathèque Confluence de Lodève propose une programmation riche et variée tout au long de l’année. \nExpositions, rencontres littéraires, ateliers créatifs, projections, concerts et spectacles rythment la vie de cet espace dédié à la découverte et à l’échange. \nProgramme complet : https://bit.ly/mediatheque_lodeve",
+        "Adresse_postale": "Rue Joseph Galtier",
+        "Contacts_du_POI": "ANIMATIONS A LA MÉDIATHÈQUE#https://mediatheque-lodeve.bibli.fr/",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/c9cfc3ed-cddb-340d-a4e5-ead6333deaea",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.7318156,
+        "Longitude": 3.31660226,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-08-27"
+      },
+      {
         "Nom_du_POI": "SÉANCES AU CINÉMA LUTÉVA",
         "Periodes_regroupees": "2025-01-01<->2026-12-31",
         "Description": "Le cinéma de Lodève est un lieu emblématique dédié à la culture cinématographique, équipé de 2 salles climatisées et situé en plein cœur de ville.\nToute l'année, il propose une programmation variée de films grand public, art et essai, jeunes publics, documentaires.",
@@ -474,7 +487,7 @@
       },
       {
         "Nom_du_POI": "MARCHÉ TRADITIONNEL DE LODÈVE",
-        "Periodes_regroupees": "2027-09-25<->2027-09-25|2027-09-18<->2027-09-18|2026-02-28<->2026-02-28|2027-08-21<->2027-08-21|2027-01-30<->2027-01-30|2027-06-12<->2027-06-12|2026-11-14<->2026-11-14|2026-01-17<->2026-01-17|2027-02-27<->2027-02-27|2026-04-11<->2026-04-11|2027-12-11<->2027-12-11|2026-01-10<->2026-01-10|2027-06-05<->2027-06-05|2027-10-16<->2027-10-16|2026-08-15<->2026-08-15|2026-07-18<->2026-07-18|2027-05-29<->2027-05-29|2027-03-20<->2027-03-20|2027-01-23<->2027-01-23|2026-01-31<->2026-01-31|2026-12-05<->2026-12-05|2027-02-13<->2027-02-13|2027-01-09<->2027-01-09|2027-11-27<->2027-11-27|2027-08-14<->2027-08-14|2026-04-25<->2026-04-25|2026-02-07<->2026-02-07|2026-06-20<->2026-06-20|2027-03-27<->2027-03-27|2026-10-17<->2026-10-17|2027-03-06<->2027-03-06|2026-04-18<->2026-04-18|2027-07-03<->2027-07-03|2027-10-23<->2027-10-23|2027-02-20<->2027-02-20|2026-03-28<->2026-03-28|2027-05-08<->2027-05-08|2027-06-26<->2027-06-26|2026-08-29<->2026-08-29|2026-01-24<->2026-01-24|2027-05-01<->2027-05-01|2027-07-24<->2027-07-24|2027-10-02<->2027-10-02|2026-01-03<->2026-01-03|2026-10-31<->2026-10-31|2027-10-09<->2027-10-09|2027-03-13<->2027-03-13|2026-11-21<->2026-11-21|2027-10-30<->2027-10-30|2026-06-13<->2026-06-13|2027-07-10<->2027-07-10|2026-02-14<->2026-02-14|2026-08-01<->2026-08-01|2026-09-26<->2026-09-26|2026-12-19<->2026-12-19|2027-09-11<->2027-09-11|2027-04-03<->2027-04-03|2026-08-08<->2026-08-08|2026-10-03<->2026-10-03|2026-07-25<->2026-07-25|2027-12-25<->2027-12-25|2027-09-04<->2027-09-04|2026-09-19<->2026-09-19|2026-11-07<->2026-11-07|2027-05-15<->2027-05-15|2027-08-07<->2027-08-07|2026-03-07<->2026-03-07|2027-07-17<->2027-07-17|2026-02-21<->2026-02-21|2026-07-11<->2026-07-11|2026-12-26<->2026-12-26|2027-07-31<->2027-07-31|2026-10-10<->2026-10-10|2026-05-02<->2026-05-02|2026-05-30<->2026-05-30|2027-02-06<->2027-02-06|2027-05-22<->2027-05-22|2026-06-06<->2026-06-06|2026-06-27<->2026-06-27|2026-05-16<->2026-05-16|2027-06-19<->2027-06-19|2027-04-24<->2027-04-24|2026-03-21<->2026-03-21|2027-11-13<->2027-11-13|2026-11-28<->2026-11-28|2027-12-04<->2027-12-04|2027-01-16<->2027-01-16|2026-07-04<->2026-07-04|2026-10-24<->2026-10-24|2026-05-23<->2026-05-23|2027-11-20<->2027-11-20|2026-03-14<->2026-03-14|2026-08-22<->2026-08-22|2026-09-12<->2026-09-12|2026-09-05<->2026-09-05|2027-12-18<->2027-12-18|2026-12-12<->2026-12-12|2027-01-02<->2027-01-02|2027-08-28<->2027-08-28|2026-04-04<->2026-04-04|2027-04-10<->2027-04-10|2027-11-06<->2027-11-06|2026-05-09<->2026-05-09|2027-04-17<->2027-04-17",
+        "Periodes_regroupees": "2027-08-21<->2027-08-21|2027-01-30<->2027-01-30|2027-06-12<->2027-06-12|2026-11-14<->2026-11-14|2026-01-17<->2026-01-17|2027-02-27<->2027-02-27|2026-04-11<->2026-04-11|2027-12-11<->2027-12-11|2026-01-10<->2026-01-10|2027-06-05<->2027-06-05|2027-10-16<->2027-10-16|2026-08-15<->2026-08-15|2026-07-18<->2026-07-18|2027-05-29<->2027-05-29|2027-03-20<->2027-03-20|2027-01-23<->2027-01-23|2026-01-31<->2026-01-31|2026-12-05<->2026-12-05|2027-02-13<->2027-02-13|2027-01-09<->2027-01-09|2027-11-27<->2027-11-27|2027-08-14<->2027-08-14|2026-04-25<->2026-04-25|2026-02-07<->2026-02-07|2026-06-20<->2026-06-20|2027-03-27<->2027-03-27|2026-10-17<->2026-10-17|2027-03-06<->2027-03-06|2026-04-18<->2026-04-18|2027-07-03<->2027-07-03|2027-10-23<->2027-10-23|2027-02-20<->2027-02-20|2026-03-28<->2026-03-28|2027-05-08<->2027-05-08|2027-06-26<->2027-06-26|2026-08-29<->2026-08-29|2026-01-24<->2026-01-24|2027-05-01<->2027-05-01|2027-07-24<->2027-07-24|2027-10-02<->2027-10-02|2026-01-03<->2026-01-03|2026-10-31<->2026-10-31|2027-10-09<->2027-10-09|2027-03-13<->2027-03-13|2026-11-21<->2026-11-21|2027-10-30<->2027-10-30|2026-06-13<->2026-06-13|2027-07-10<->2027-07-10|2026-02-14<->2026-02-14|2026-08-01<->2026-08-01|2026-09-26<->2026-09-26|2026-12-19<->2026-12-19|2027-09-11<->2027-09-11|2027-04-03<->2027-04-03|2026-08-08<->2026-08-08|2026-10-03<->2026-10-03|2026-07-25<->2026-07-25|2027-12-25<->2027-12-25|2027-09-04<->2027-09-04|2026-09-19<->2026-09-19|2026-11-07<->2026-11-07|2027-05-15<->2027-05-15|2027-08-07<->2027-08-07|2026-03-07<->2026-03-07|2027-07-17<->2027-07-17|2026-02-21<->2026-02-21|2026-07-11<->2026-07-11|2026-12-26<->2026-12-26|2027-07-31<->2027-07-31|2026-10-10<->2026-10-10|2026-05-02<->2026-05-02|2026-05-30<->2026-05-30|2027-02-06<->2027-02-06|2027-05-22<->2027-05-22|2026-06-06<->2026-06-06|2026-06-27<->2026-06-27|2026-05-16<->2026-05-16|2027-06-19<->2027-06-19|2027-04-24<->2027-04-24|2026-03-21<->2026-03-21|2027-11-13<->2027-11-13|2026-11-28<->2026-11-28|2027-12-04<->2027-12-04|2027-01-16<->2027-01-16|2026-07-04<->2026-07-04|2026-10-24<->2026-10-24|2026-05-23<->2026-05-23|2027-11-20<->2027-11-20|2026-03-14<->2026-03-14|2026-08-22<->2026-08-22|2026-09-12<->2026-09-12|2026-09-05<->2026-09-05|2027-12-18<->2027-12-18|2026-12-12<->2026-12-12|2027-01-02<->2027-01-02|2027-08-28<->2027-08-28|2026-04-04<->2026-04-04|2027-04-10<->2027-04-10|2027-11-06<->2027-11-06|2026-05-09<->2026-05-09|2027-04-17<->2027-04-17|2027-09-25<->2027-09-25|2027-09-18<->2027-09-18|2026-02-28<->2026-02-28",
         "Description": "Le samedi matin, venez flâner sur le marché traditionnel de Lodève et faire vos emplettes sur les nombreux stands. Traditionnel, bio, produits du terroir, paysans, producteurs, fleurs, vêtements...",
         "Adresse_postale": "Place du marché",
         "Contacts_du_POI": "MARCHÉ TRADITIONNEL DE LODÈVE#https://lodeve.fr/",
@@ -512,43 +525,17 @@
         "Date_de_mise_a_jour": "2026-03-31"
       },
       {
-        "Nom_du_POI": "BROCANTE  - VIDE-GRENIER DE LODÈVE",
-        "Periodes_regroupees": "2026-01-25<->2026-01-25|2026-07-12<->2026-07-12|2026-06-07<->2026-06-07|2027-01-24<->2027-01-24|2026-08-02<->2026-08-02|2026-03-08<->2026-03-08|2027-11-21<->2027-11-21|2027-06-13<->2027-06-13|2027-05-16<->2027-05-16|2026-06-28<->2026-06-28|2026-02-08<->2026-02-08|2027-10-10<->2027-10-10|2027-03-21<->2027-03-21|2027-07-04<->2027-07-04|2026-10-11<->2026-10-11|2027-05-23<->2027-05-23|2026-12-20<->2026-12-20|2026-12-13<->2026-12-13|2026-11-15<->2026-11-15|2027-03-28<->2027-03-28|2027-04-18<->2027-04-18|2027-11-28<->2027-11-28|2026-08-30<->2026-08-30|2026-04-05<->2026-04-05|2027-12-19<->2027-12-19|2027-04-25<->2027-04-25|2026-09-27<->2026-09-27|2026-02-22<->2026-02-22|2026-03-15<->2026-03-15|2026-03-01<->2026-03-01|2026-05-10<->2026-05-10|2026-05-17<->2026-05-17|2027-07-18<->2027-07-18|2026-06-14<->2026-06-14|2027-09-12<->2027-09-12|2027-10-03<->2027-10-03|2027-03-14<->2027-03-14|2027-03-07<->2027-03-07|2027-05-02<->2027-05-02|2027-10-24<->2027-10-24|2027-06-06<->2027-06-06|2026-11-08<->2026-11-08|2027-05-30<->2027-05-30|2027-04-04<->2027-04-04|2026-09-13<->2026-09-13|2027-10-17<->2027-10-17|2026-12-27<->2026-12-27|2026-03-22<->2026-03-22|2026-08-23<->2026-08-23|2027-11-14<->2027-11-14|2026-04-12<->2026-04-12|2026-04-19<->2026-04-19|2026-05-03<->2026-05-03|2027-10-31<->2027-10-31|2026-12-06<->2026-12-06|2027-02-14<->2027-02-14|2026-07-19<->2026-07-19|2026-07-26<->2026-07-26|2027-07-11<->2027-07-11|2026-02-01<->2026-02-01|2027-11-07<->2027-11-07|2026-06-21<->2026-06-21|2026-10-25<->2026-10-25|2027-12-12<->2027-12-12|2027-09-19<->2027-09-19|2026-11-29<->2026-11-29|2027-02-21<->2027-02-21|2027-08-01<->2027-08-01|2027-05-09<->2027-05-09|2026-07-05<->2026-07-05|2026-04-26<->2026-04-26|2026-01-11<->2026-01-11|2027-01-17<->2027-01-17|2027-12-05<->2027-12-05|2027-08-29<->2027-08-29|2027-06-27<->2027-06-27|2027-07-25<->2027-07-25|2026-08-09<->2026-08-09|2027-08-08<->2027-08-08|2027-06-20<->2027-06-20|2027-01-03<->2027-01-03|2026-02-15<->2026-02-15|2026-11-22<->2026-11-22|2026-08-16<->2026-08-16|2026-01-18<->2026-01-18|2026-09-06<->2026-09-06|2026-05-31<->2026-05-31|2027-09-05<->2027-09-05|2027-08-22<->2027-08-22|2027-08-15<->2027-08-15|2027-09-26<->2027-09-26|2026-01-04<->2026-01-04|2027-01-31<->2027-01-31|2027-12-26<->2027-12-26|2026-05-24<->2026-05-24|2026-11-01<->2026-11-01|2027-02-28<->2027-02-28|2026-10-04<->2026-10-04|2027-04-11<->2027-04-11|2026-10-18<->2026-10-18|2027-01-10<->2027-01-10|2027-02-07<->2027-02-07|2026-09-20<->2026-09-20|2026-03-29<->2026-03-29",
-        "Description": "Les Brocs’Arts de Lodève tous les dimanches matins sur le parking de la sous-préfecture dans le secteur des allées de Verdun-esplanade à Lodève.",
-        "Adresse_postale": "Place de la République",
-        "Contacts_du_POI": "BROCANTE  - VIDE-GRENIER DE LODÈVE#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/efdaa54c-007f-3610-a59c-035157b11d95",
+        "Nom_du_POI": "STAGE DE SCULPTURE ET MODELAGE D’ARGILE À LODÈVE AVEC SOLVEIG LAFITTE",
+        "Periodes_regroupees": "2026-10-31<->2026-11-01|2026-10-24<->2026-10-25|2026-12-05<->2026-12-06|2026-11-14<->2026-11-15",
+        "Description": "Stage de sculpture et modelage d’argile pour adultes, une parenthèse créative et apaisante pour laisser libre cours à son imagination.",
+        "Adresse_postale": "Route de Montpellier",
+        "Contacts_du_POI": "#|STAGE DE SCULPTURE ET MODELAGE D’ARGILE À LODÈVE AVEC SOLVEIG LAFITTE#https://lasol30.wixsite.com/solveig",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/a9635c36-f507-35c3-b890-b91e22111dac",
         "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.73304,
-        "Longitude": 3.31894,
+        "Latitude": 43.7181981,
+        "Longitude": 3.3241559,
         "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-03-11"
-      },
-      {
-        "Nom_du_POI": "ANIMATIONS A LA MÉDIATHÈQUE",
-        "Periodes_regroupees": "2026-01-01<->2026-12-31",
-        "Description": "Le pôle culturel - Médiathèque Confluence de Lodève propose une programmation riche et variée tout au long de l’année. \nExpositions, rencontres littéraires, ateliers créatifs, projections, concerts et spectacles rythment la vie de cet espace dédié à la découverte et à l’échange. \nProgramme complet : https://bit.ly/mediatheque_lodeve",
-        "Adresse_postale": "Rue Joseph Galtier",
-        "Contacts_du_POI": "ANIMATIONS A LA MÉDIATHÈQUE#https://mediatheque-lodeve.bibli.fr/",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/c9cfc3ed-cddb-340d-a4e5-ead6333deaea",
-        "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7318156,
-        "Longitude": 3.31660226,
-        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-08-27"
-      },
-      {
-        "Nom_du_POI": "RÉPARE & VÉLO",
-        "Periodes_regroupees": "2027-01-01<->2027-07-01|2026-10-01<->2026-12-30",
-        "Description": "Un moment de partage de connaissance, avec des passionnés, pour apprendre à réparer son vélo.",
-        "Adresse_postale": "17, Boulevard Jean Jaurès",
-        "Contacts_du_POI": "RÉPARE & VÉLO#https://www.labeilleverte.net/",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/7a5250b9-18b5-375d-a45d-5c15e2441c72",
-        "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7300748,
-        "Longitude": 3.3200529,
-        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-10-04"
+        "Date_de_mise_a_jour": "2026-10-13"
       },
       {
         "Nom_du_POI": "MONTÉE AU CLOCHER DE LA CATHÉDRALE SAINT-FULCRAN",
@@ -590,19 +577,6 @@
         "Date_de_mise_a_jour": "2026-10-12"
       },
       {
-        "Nom_du_POI": "STAGE DE SCULPTURE ET MODELAGE D’ARGILE À LODÈVE AVEC SOLVEIG LAFITTE",
-        "Periodes_regroupees": "2026-10-24<->2026-10-25|2026-12-05<->2026-12-06|2026-11-14<->2026-11-15|2026-10-31<->2026-11-01",
-        "Description": "Stage de sculpture et modelage d’argile pour adultes, une parenthèse créative et apaisante pour laisser libre cours à son imagination.",
-        "Adresse_postale": "Route de Montpellier",
-        "Contacts_du_POI": "#|STAGE DE SCULPTURE ET MODELAGE D’ARGILE À LODÈVE AVEC SOLVEIG LAFITTE#https://lasol30.wixsite.com/solveig",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/a9635c36-f507-35c3-b890-b91e22111dac",
-        "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7181981,
-        "Longitude": 3.3241559,
-        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-10-13"
-      },
-      {
         "Nom_du_POI": "STAGE DE POTERIE",
         "Periodes_regroupees": "2026-10-17<->2026-10-18|2026-12-05<->2026-12-06",
         "Description": "Débutant ou amateur souhaitant se perfectionner, découvrez les gestes essentiels du tournage lors d’un stage intensif de deux jours en petit groupe. Préparation de la terre, centrage, façonnage, tournassage et décor aux engobes : apprenez à maîtriser les différentes étapes pour réaliser vos propres bols, boîtes, saladiers ou pichets, avec un accompagnement personnalisé.",
@@ -616,17 +590,17 @@
         "Date_de_mise_a_jour": "2026-10-12"
       },
       {
-        "Nom_du_POI": "SOIRÉE DE SOUTIEN AU PLANNING FAMILIAL DE LODÈVE",
-        "Periodes_regroupees": "2026-12-04<->2026-12-04",
-        "Description": "Spectacle avec buvette, cantine, conseillé à partir de 8 ans.",
-        "Adresse_postale": "9 Avenue Denfert",
-        "Contacts_du_POI": "SOIRÉE DE SOUTIEN AU PLANNING FAMILIAL DE LODÈVE#|#https://www.onparticipe.fr/b/MuertoCocoPlanningFamilial",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/34808f0e-b116-3762-a4b8-263969bb7023",
+        "Nom_du_POI": "RÉPARE & VÉLO",
+        "Periodes_regroupees": "2027-01-01<->2027-07-01|2026-10-01<->2026-12-30",
+        "Description": "Un moment de partage de connaissance, avec des passionnés, pour apprendre à réparer son vélo.",
+        "Adresse_postale": "17, Boulevard Jean Jaurès",
+        "Contacts_du_POI": "RÉPARE & VÉLO#https://www.labeilleverte.net/",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/7a5250b9-18b5-375d-a45d-5c15e2441c72",
         "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7301048,
-        "Longitude": 3.3240831,
+        "Latitude": 43.7300748,
+        "Longitude": 3.3200529,
         "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
-        "Date_de_mise_a_jour": "2026-11-27"
+        "Date_de_mise_a_jour": "2026-10-04"
       },
       {
         "Nom_du_POI": "STAGE \" JEUX DE JAMBES\"",
@@ -642,15 +616,15 @@
         "Date_de_mise_a_jour": "2026-11-23"
       },
       {
-        "Nom_du_POI": "ATELIER \"RÉPARE ET CAFÉ\"",
-        "Periodes_regroupees": "2026-12-03<->2026-12-03",
-        "Description": "Apprenez à entretenir et réparer vos petits appareils électroménagers",
-        "Adresse_postale": "11 Avenue Docteur Joseph Maury",
-        "Contacts_du_POI": "ATELIER \"RÉPARE ET CAFÉ\"#https://www.labeilleverte.net/",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/32/5302f494-e3c5-382a-a7f8-4dd486351eda",
+        "Nom_du_POI": "SOIRÉE DE SOUTIEN AU PLANNING FAMILIAL DE LODÈVE",
+        "Periodes_regroupees": "2026-12-04<->2026-12-04",
+        "Description": "Spectacle avec buvette, cantine, conseillé à partir de 8 ans.",
+        "Adresse_postale": "9 Avenue Denfert",
+        "Contacts_du_POI": "SOIRÉE DE SOUTIEN AU PLANNING FAMILIAL DE LODÈVE#|#https://www.onparticipe.fr/b/MuertoCocoPlanningFamilial",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/34808f0e-b116-3762-a4b8-263969bb7023",
         "Code_postal_et_commune": "34700#Lodève",
-        "Latitude": 43.7328026,
-        "Longitude": 3.3140393,
+        "Latitude": 43.7301048,
+        "Longitude": 3.3240831,
         "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
         "Date_de_mise_a_jour": "2026-11-27"
       },
@@ -666,6 +640,58 @@
         "Longitude": 3.3213462,
         "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
         "Date_de_mise_a_jour": "2026-11-19"
+      },
+      {
+        "Nom_du_POI": "NOËL À LA BOUTIQUE \"VITRINE DE TERRITOIRE\" DE L'OFFICE DE TOURISME LODÉVOIS ET LARZAC",
+        "Periodes_regroupees": "2026-12-01<->2026-12-31",
+        "Description": "Laissez-vous tenter par des idées cadeaux originales : Des coffrets cadeaux pour tous les goûts / Des produits artisanaux et cosmétiques locaux / Des livres et des jouets ludiques et instructifs pour éveiller petits et grands.",
+        "Adresse_postale": "7 Place du Rialto",
+        "Contacts_du_POI": "NOËL À LA BOUTIQUE \"VITRINE DE TERRITOIRE\" DE L'OFFICE DE TOURISME LODÉVOIS ET LARZAC#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/8794ea3f-6f13-3d0e-ab3d-88a5d9019db6",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.73244,
+        "Longitude": 3.31902,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-12-03"
+      },
+      {
+        "Nom_du_POI": "PARADE DE NOËL ET FEU D'ARTIFICE",
+        "Periodes_regroupees": "2026-12-20<->2026-12-20|2026-12-20<->2026-12-20",
+        "Description": "Parade de Noël dans les rues de Lodève et feu d'artifice",
+        "Adresse_postale": "Boulevard de la Liberté",
+        "Contacts_du_POI": "PARADE DE NOËL ET FEU D'ARTIFICE#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/99e0e00b-9635-349d-9ac3-0bc45eff0296",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.732076,
+        "Longitude": 3.3207672,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-12-03"
+      },
+      {
+        "Nom_du_POI": "LODÈVE EN FÊTE ! ANIMATION ET GOURMANDISES DE NOËL",
+        "Periodes_regroupees": "2026-12-19<->2026-12-19",
+        "Description": "La magie de Noël vous attend à Lodève avec des animations gratuites !",
+        "Adresse_postale": "11 Avenue Docteur Joseph Maury",
+        "Contacts_du_POI": "LODÈVE EN FÊTE ! ANIMATION ET GOURMANDISES DE NOËL#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/ab33b3d7-12f7-33be-857a-39a8d44e4b75",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.7328026,
+        "Longitude": 3.3140393,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-12-03"
+      },
+      {
+        "Nom_du_POI": "MARCHÉ DE NOEL DE LODÈVE",
+        "Periodes_regroupees": "2026-12-20<->2026-12-20",
+        "Description": "Marché de Noël, place du marché et alentours. \nVenez nombreux  et retrouvez nos artisans, créateurs et producteurs locaux.",
+        "Adresse_postale": "Place du Marché",
+        "Contacts_du_POI": "MARCHÉ DE NOEL DE LODÈVE#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/326009b7-02d5-3a3f-9259-f11ca3f103d2",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.730742,
+        "Longitude": 3.3200558,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-12-03"
       },
       {
         "Nom_du_POI": "LOTO À LODÈVE",
@@ -692,6 +718,45 @@
         "Longitude": 3.31589418,
         "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
         "Date_de_mise_a_jour": "2026-09-16"
+      },
+      {
+        "Nom_du_POI": "LA MAGIE DE NOËL À LODÈVE",
+        "Periodes_regroupees": "2026-12-02<->2026-12-24",
+        "Description": "La magie de Noël s’installe à Lodève avec un mois de festivités pour tous : marché de Noël, spectacles, ateliers, fête foraine, visites, concerts et plus encore.",
+        "Adresse_postale": null,
+        "Contacts_du_POI": "LA MAGIE DE NOËL À LODÈVE#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/32/7db5b528-fa1a-30db-b5ba-9ee3ebaf4238",
+        "Code_postal_et_commune": "34700#Lodève",
+        "Latitude": 43.7315052,
+        "Longitude": 3.3232496,
+        "Createur_de_la_donnee": "34 - OT LODEVOIS ET LARZAC",
+        "Date_de_mise_a_jour": "2026-12-03"
+      },
+      {
+        "Nom_du_POI": "Cinéma \"Moulin\"",
+        "Periodes_regroupees": "2026-12-04<->2026-12-06",
+        "Description": "Séances les vendredi et samedi à 21h et le dimanche à 17h. Un film par semaine à l'affiche.",
+        "Adresse_postale": null,
+        "Contacts_du_POI": "Cinéma Le Temple#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/31/e73ea435-0604-384a-9f86-589d21e7f8f5",
+        "Code_postal_et_commune": "12360#Camarès",
+        "Latitude": 43.82340843,
+        "Longitude": 2.87939447,
+        "Createur_de_la_donnee": "HIT Aveyron (ADAT Aveyron)",
+        "Date_de_mise_a_jour": "2026-11-30"
+      },
+      {
+        "Nom_du_POI": "Cinéma \"Demain je tombe amoureux\"",
+        "Periodes_regroupees": "2026-12-18<->2026-12-20",
+        "Description": "Séances les vendredi et samedi à 21h et le dimanche à 17h. Un film par semaine à l'affiche.",
+        "Adresse_postale": null,
+        "Contacts_du_POI": "Cinéma Le Temple#",
+        "URI_ID_du_POI": "https://data.datatourisme.fr/31/1b8c32ca-e141-3f81-8260-a18bf58ec902",
+        "Code_postal_et_commune": "12360#Camarès",
+        "Latitude": 43.82340843,
+        "Longitude": 2.87939447,
+        "Createur_de_la_donnee": "HIT Aveyron (ADAT Aveyron)",
+        "Date_de_mise_a_jour": "2026-11-30"
       },
       {
         "Nom_du_POI": "Cinéma \"Changer l'eau des fleurs\"",
@@ -731,38 +796,12 @@
         "Longitude": 2.87939447,
         "Createur_de_la_donnee": "HIT Aveyron (ADAT Aveyron)",
         "Date_de_mise_a_jour": "2026-11-30"
-      },
-      {
-        "Nom_du_POI": "Cinéma \"Demain je tombe amoureux\"",
-        "Periodes_regroupees": "2026-12-18<->2026-12-20",
-        "Description": "Séances les vendredi et samedi à 21h et le dimanche à 17h. Un film par semaine à l'affiche.",
-        "Adresse_postale": null,
-        "Contacts_du_POI": "Cinéma Le Temple#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/31/1b8c32ca-e141-3f81-8260-a18bf58ec902",
-        "Code_postal_et_commune": "12360#Camarès",
-        "Latitude": 43.82340843,
-        "Longitude": 2.87939447,
-        "Createur_de_la_donnee": "HIT Aveyron (ADAT Aveyron)",
-        "Date_de_mise_a_jour": "2026-11-30"
-      },
-      {
-        "Nom_du_POI": "Cinéma \"Moulin\"",
-        "Periodes_regroupees": "2026-12-04<->2026-12-06",
-        "Description": "Séances les vendredi et samedi à 21h et le dimanche à 17h. Un film par semaine à l'affiche.",
-        "Adresse_postale": null,
-        "Contacts_du_POI": "Cinéma Le Temple#",
-        "URI_ID_du_POI": "https://data.datatourisme.fr/31/e73ea435-0604-384a-9f86-589d21e7f8f5",
-        "Code_postal_et_commune": "12360#Camarès",
-        "Latitude": 43.82340843,
-        "Longitude": 2.87939447,
-        "Createur_de_la_donnee": "HIT Aveyron (ADAT Aveyron)",
-        "Date_de_mise_a_jour": "2026-11-30"
       }
     ]
   },
   "cenomes": {
     "source": "https://esquirols.fr/assets/data/ardoise-cenomes.json",
-    "receivedOn": "2026-12-03",
+    "receivedOn": "2026-12-04",
     "sha256": "0be77604e470a1703de7185a0fe8861f1bf8ba699b8078780c35029b4a97f241",
     "data": {
       "version": 1,

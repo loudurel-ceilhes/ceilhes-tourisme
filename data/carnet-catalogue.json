@@ -108,6 +108,15 @@
       ]
     },
     {
+      "id": "ev-09d3850993824a29",
+      "title": "Lodève en fête ! animation et gourmandises de noël",
+      "category": "Événement",
+      "url": "/agenda.html#ev-09d3850993824a29",
+      "dates": [
+        "2026-12-19"
+      ]
+    },
+    {
       "id": "ev-0c522b889a9a6547",
       "title": "La grande expérience du professeur rafouh",
       "category": "Événement",
@@ -154,6 +163,15 @@
       "title": "Stage de poterie",
       "category": "Événement",
       "url": "/agenda.html#ev-150620829efa7b09"
+    },
+    {
+      "id": "ev-18e3ef5b49e23193",
+      "title": "Parade de noël et feu d’artifice",
+      "category": "Événement",
+      "url": "/agenda.html#ev-18e3ef5b49e23193",
+      "dates": [
+        "2026-12-20"
+      ]
     },
     {
       "id": "ev-1bbf8d4fa8eaccf7",
@@ -566,6 +584,12 @@
       ]
     },
     {
+      "id": "ev-8f754fa924dd36e5",
+      "title": "Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac",
+      "category": "Événement",
+      "url": "/agenda.html#ev-8f754fa924dd36e5"
+    },
+    {
       "id": "ev-93d023620d13d879",
       "title": "Escape game : urgence paléo adulte",
       "category": "Événement",
@@ -583,6 +607,15 @@
       "dates": [
         "2027-01-03",
         "2027-02-07"
+      ]
+    },
+    {
+      "id": "ev-9852d2f92f552815",
+      "title": "Marché de noel de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-9852d2f92f552815",
+      "dates": [
+        "2026-12-20"
       ]
     },
     {
@@ -766,15 +799,6 @@
       ]
     },
     {
-      "id": "ev-c3aa33642535166d",
-      "title": "Atelier \"répare et café\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-c3aa33642535166d",
-      "dates": [
-        "2026-12-03"
-      ]
-    },
-    {
       "id": "ev-c6880bcf99078314",
       "title": "Journée mexicaine : conférence bien-être",
       "category": "Événement",
@@ -824,15 +848,6 @@
       "title": "Cinéma \"Astérix le Royaume de Nubie\"",
       "category": "Événement",
       "url": "/agenda.html#ev-d74818459c7cc81c"
-    },
-    {
-      "id": "ev-dcf6ddc526216a1d",
-      "title": "Sophrologie",
-      "category": "Événement",
-      "url": "/agenda.html#ev-dcf6ddc526216a1d",
-      "dates": [
-        "2026-12-03"
-      ]
     },
     {
       "id": "ev-e92858a1ac8e2476",
@@ -913,6 +928,12 @@
       "title": "Stage de sculpture et modelage d’argile à lodève avec solveig lafitte",
       "category": "Événement",
       "url": "/agenda.html#ev-efdb6a5fac1094d4"
+    },
+    {
+      "id": "ev-f319aba2dae313c7",
+      "title": "La magie de noël à lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-f319aba2dae313c7"
     },
     {
       "id": "ev-f3da443795d732ea",
