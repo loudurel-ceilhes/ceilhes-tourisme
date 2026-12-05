@@ -99,15 +99,6 @@
       "url": "/circuits-producteurs.html#roquefort"
     },
     {
-      "id": "ev-029b39706e43b8a0",
-      "title": "Soirée raclette",
-      "category": "Événement",
-      "url": "/agenda.html#ev-029b39706e43b8a0",
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
       "id": "ev-09d3850993824a29",
       "title": "Lodève en fête ! animation et gourmandises de noël",
       "category": "Événement",
@@ -128,24 +119,6 @@
         "2027-02-11",
         "2027-02-16",
         "2027-02-18"
-      ]
-    },
-    {
-      "id": "ev-10dcbccd4a153dde",
-      "title": "Soirée de soutien au planning familial de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-10dcbccd4a153dde",
-      "dates": [
-        "2026-12-04"
-      ]
-    },
-    {
-      "id": "ev-126e29d55d73a4ac",
-      "title": "Repas spectacle de la sainte barbe",
-      "category": "Événement",
-      "url": "/agenda.html#ev-126e29d55d73a4ac",
-      "dates": [
-        "2026-12-04"
       ]
     },
     {
@@ -293,6 +266,15 @@
       "title": "Cinéma \"Moulin\"",
       "category": "Événement",
       "url": "/agenda.html#ev-50b6f621dabe59e7"
+    },
+    {
+      "id": "ev-5d56b89fb24e82a7",
+      "title": "Soirée raclette",
+      "category": "Événement",
+      "url": "/agenda.html#ev-5d56b89fb24e82a7",
+      "dates": [
+        "2027-03-05"
+      ]
     },
     {
       "id": "ev-603bb2c5c5e4adc1",
@@ -676,7 +658,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-aee9609f872362cd",
       "dates": [
-        "2026-12-04",
         "2026-12-05",
         "2026-12-09",
         "2026-12-11",
