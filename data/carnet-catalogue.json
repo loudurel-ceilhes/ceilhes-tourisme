@@ -132,12 +132,6 @@
       ]
     },
     {
-      "id": "ev-150620829efa7b09",
-      "title": "Stage de poterie",
-      "category": "Événement",
-      "url": "/agenda.html#ev-150620829efa7b09"
-    },
-    {
       "id": "ev-18e3ef5b49e23193",
       "title": "Parade de noël et feu d’artifice",
       "category": "Événement",
@@ -187,15 +181,6 @@
       "title": "Répare & vélo",
       "category": "Événement",
       "url": "/agenda.html#ev-2c378e48296df3a9"
-    },
-    {
-      "id": "ev-2d98376f23043c88",
-      "title": "Sortie nature : la rivière et sa forêt",
-      "category": "Événement",
-      "url": "/agenda.html#ev-2d98376f23043c88",
-      "dates": [
-        "2026-12-06"
-      ]
     },
     {
       "id": "ev-3c7f42a6b1b86324",
@@ -261,12 +246,6 @@
       ]
     },
     {
-      "id": "ev-50b6f621dabe59e7",
-      "title": "Cinéma \"Moulin\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-50b6f621dabe59e7"
-    },
-    {
       "id": "ev-5d56b89fb24e82a7",
       "title": "Soirée raclette",
       "category": "Événement",
@@ -281,7 +260,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-603bb2c5c5e4adc1",
       "dates": [
-        "2026-12-06",
         "2027-01-03",
         "2027-02-07",
         "2027-03-07",
@@ -317,7 +295,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-654e0e8c07db3eea",
       "dates": [
-        "2026-12-06",
         "2026-12-13",
         "2026-12-20",
         "2026-12-27",
@@ -392,24 +369,6 @@
         "2027-02-17",
         "2027-02-19",
         "2027-02-21"
-      ]
-    },
-    {
-      "id": "ev-6ba07b26573a775f",
-      "title": "Stage \" jeux de jambes\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-6ba07b26573a775f",
-      "dates": [
-        "2026-12-06"
-      ]
-    },
-    {
-      "id": "ev-6f56dbd186c87a69",
-      "title": "Rando telethon avec taill aventure",
-      "category": "Événement",
-      "url": "/agenda.html#ev-6f56dbd186c87a69",
-      "dates": [
-        "2026-12-06"
       ]
     },
     {
@@ -534,15 +493,6 @@
       "url": "/agenda.html#ev-8248ed2ff90f7954",
       "dates": [
         "2026-12-18"
-      ]
-    },
-    {
-      "id": "ev-87779d54b1f97179",
-      "title": "Les dimanches du patrimoine : l’hôtel de fleury : toute une histoire !",
-      "category": "Événement",
-      "url": "/agenda.html#ev-87779d54b1f97179",
-      "dates": [
-        "2026-12-06"
       ]
     },
     {
@@ -807,15 +757,6 @@
       ]
     },
     {
-      "id": "ev-cf34a319f6f56030",
-      "title": "Marché de noël",
-      "category": "Événement",
-      "url": "/agenda.html#ev-cf34a319f6f56030",
-      "dates": [
-        "2026-12-06"
-      ]
-    },
-    {
       "id": "ev-d4b1a089c4a97654",
       "title": "Still life with pomegranates",
       "category": "Événement",
@@ -906,12 +847,6 @@
       "dates": [
         "2026-12-13"
       ]
-    },
-    {
-      "id": "ev-efdb6a5fac1094d4",
-      "title": "Stage de sculpture et modelage d’argile à lodève avec solveig lafitte",
-      "category": "Événement",
-      "url": "/agenda.html#ev-efdb6a5fac1094d4"
     },
     {
       "id": "ev-f319aba2dae313c7",
