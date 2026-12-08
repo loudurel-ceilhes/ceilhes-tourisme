@@ -99,29 +99,6 @@
       "url": "/circuits-producteurs.html#roquefort"
     },
     {
-      "id": "ev-09d3850993824a29",
-      "title": "Lodève en fête ! animation et gourmandises de noël",
-      "category": "Événement",
-      "url": "/agenda.html#ev-09d3850993824a29",
-      "dates": [
-        "2026-12-19"
-      ]
-    },
-    {
-      "id": "ev-0c522b889a9a6547",
-      "title": "La grande expérience du professeur rafouh",
-      "category": "Événement",
-      "url": "/agenda.html#ev-0c522b889a9a6547",
-      "dates": [
-        "2026-12-22",
-        "2026-12-23",
-        "2027-02-09",
-        "2027-02-11",
-        "2027-02-16",
-        "2027-02-18"
-      ]
-    },
-    {
       "id": "ev-146a0b1ef64517e9",
       "title": "Atelier \"apprenez à vous soigner naturellement\"",
       "category": "Événement",
@@ -129,15 +106,6 @@
       "dates": [
         "2026-12-15",
         "2027-01-19"
-      ]
-    },
-    {
-      "id": "ev-18e3ef5b49e23193",
-      "title": "Parade de noël et feu d’artifice",
-      "category": "Événement",
-      "url": "/agenda.html#ev-18e3ef5b49e23193",
-      "dates": [
-        "2026-12-20"
       ]
     },
     {
@@ -159,216 +127,12 @@
       ]
     },
     {
-      "id": "ev-22eb7d1d2598276c",
-      "title": "Mission cosmos : créez en famille !",
-      "category": "Événement",
-      "url": "/agenda.html#ev-22eb7d1d2598276c",
-      "dates": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-29",
-        "2026-12-30"
-      ]
-    },
-    {
-      "id": "ev-2bcaeeac5143a908",
-      "title": "Cinéma \"Documentaire - Gabin\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-2bcaeeac5143a908"
-    },
-    {
-      "id": "ev-2c378e48296df3a9",
-      "title": "Répare & vélo",
-      "category": "Événement",
-      "url": "/agenda.html#ev-2c378e48296df3a9"
-    },
-    {
-      "id": "ev-3c7f42a6b1b86324",
-      "title": "Marché traditionnel de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-3c7f42a6b1b86324",
-      "dates": [
-        "2026-12-12",
-        "2026-12-19",
-        "2026-12-26",
-        "2027-01-02",
-        "2027-01-09",
-        "2027-01-16",
-        "2027-01-23",
-        "2027-01-30",
-        "2027-02-06",
-        "2027-02-13",
-        "2027-02-20",
-        "2027-02-27",
-        "2027-03-06",
-        "2027-03-13",
-        "2027-03-20",
-        "2027-03-27",
-        "2027-04-03",
-        "2027-04-10",
-        "2027-04-17",
-        "2027-04-24",
-        "2027-05-01",
-        "2027-05-08",
-        "2027-05-15",
-        "2027-05-22",
-        "2027-05-29",
-        "2027-06-05",
-        "2027-06-12",
-        "2027-06-19",
-        "2027-06-26",
-        "2027-07-03",
-        "2027-07-10",
-        "2027-07-17",
-        "2027-07-24",
-        "2027-07-31",
-        "2027-08-07",
-        "2027-08-14",
-        "2027-08-21",
-        "2027-08-28",
-        "2027-09-04",
-        "2027-09-11",
-        "2027-09-18",
-        "2027-09-25",
-        "2027-10-02",
-        "2027-10-09",
-        "2027-10-16",
-        "2027-10-23",
-        "2027-10-30",
-        "2027-11-06",
-        "2027-11-13",
-        "2027-11-20",
-        "2027-11-27",
-        "2027-12-04",
-        "2027-12-11",
-        "2027-12-18",
-        "2027-12-25"
-      ]
-    },
-    {
       "id": "ev-5d56b89fb24e82a7",
       "title": "Soirée raclette",
       "category": "Événement",
       "url": "/agenda.html#ev-5d56b89fb24e82a7",
       "dates": [
         "2027-03-05"
-      ]
-    },
-    {
-      "id": "ev-603bb2c5c5e4adc1",
-      "title": "Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-603bb2c5c5e4adc1",
-      "dates": [
-        "2027-01-03",
-        "2027-02-07",
-        "2027-03-07",
-        "2027-04-04",
-        "2027-05-02",
-        "2027-06-06",
-        "2027-07-04",
-        "2027-08-01"
-      ]
-    },
-    {
-      "id": "ev-62294f8b47c905ef",
-      "title": "Petites histoires de dino",
-      "category": "Événement",
-      "url": "/agenda.html#ev-62294f8b47c905ef",
-      "dates": [
-        "2026-12-22",
-        "2026-12-29"
-      ]
-    },
-    {
-      "id": "ev-629814bdaaa341e4",
-      "title": "Feu d’artifice et apéritif de noël",
-      "category": "Événement",
-      "url": "/agenda.html#ev-629814bdaaa341e4",
-      "dates": [
-        "2026-12-18"
-      ]
-    },
-    {
-      "id": "ev-654e0e8c07db3eea",
-      "title": "Brocante  - vide-grenier de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-654e0e8c07db3eea",
-      "dates": [
-        "2026-12-13",
-        "2026-12-20",
-        "2026-12-27",
-        "2027-01-03",
-        "2027-01-10",
-        "2027-01-17",
-        "2027-01-24",
-        "2027-01-31",
-        "2027-02-07",
-        "2027-02-14",
-        "2027-02-21",
-        "2027-02-28",
-        "2027-03-07",
-        "2027-03-14",
-        "2027-03-21",
-        "2027-03-28",
-        "2027-04-04",
-        "2027-04-11",
-        "2027-04-18",
-        "2027-04-25",
-        "2027-05-02",
-        "2027-05-09",
-        "2027-05-16",
-        "2027-05-23",
-        "2027-05-30",
-        "2027-06-06",
-        "2027-06-13",
-        "2027-06-20",
-        "2027-06-27",
-        "2027-07-04",
-        "2027-07-11",
-        "2027-07-18",
-        "2027-07-25",
-        "2027-08-01",
-        "2027-08-08",
-        "2027-08-15",
-        "2027-08-22",
-        "2027-08-29",
-        "2027-09-05",
-        "2027-09-12",
-        "2027-09-19",
-        "2027-09-26",
-        "2027-10-03",
-        "2027-10-10",
-        "2027-10-17",
-        "2027-10-24",
-        "2027-10-31",
-        "2027-11-07",
-        "2027-11-14",
-        "2027-11-21",
-        "2027-11-28",
-        "2027-12-05",
-        "2027-12-12",
-        "2027-12-19",
-        "2027-12-26"
-      ]
-    },
-    {
-      "id": "ev-6b7e6f5c4c96e05c",
-      "title": "Visite guidée famille de l’exposition «météorites entre ciel et terre »",
-      "category": "Événement",
-      "url": "/agenda.html#ev-6b7e6f5c4c96e05c",
-      "dates": [
-        "2026-12-20",
-        "2026-12-23",
-        "2026-12-27",
-        "2026-12-29",
-        "2026-12-30",
-        "2027-02-10",
-        "2027-02-12",
-        "2027-02-14",
-        "2027-02-17",
-        "2027-02-19",
-        "2027-02-21"
       ]
     },
     {
@@ -436,66 +200,6 @@
       ]
     },
     {
-      "id": "ev-725cd1ff3cd252be",
-      "title": "Cours de couture",
-      "category": "Événement",
-      "url": "/agenda.html#ev-725cd1ff3cd252be"
-    },
-    {
-      "id": "ev-7812853921e550ab",
-      "title": "« faites un voeu »",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7812853921e550ab",
-      "dates": [
-        "2026-12-29"
-      ]
-    },
-    {
-      "id": "ev-7921bd4edebc8756",
-      "title": "Rencontre avec l’art visionnaire & les peuples premiers",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7921bd4edebc8756"
-    },
-    {
-      "id": "ev-7caace8ad7041b6a",
-      "title": "Projection du film \" naïs de marcel pagnol \"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7caace8ad7041b6a",
-      "dates": [
-        "2026-12-13"
-      ]
-    },
-    {
-      "id": "ev-7ce56e1880a13586",
-      "title": "Cours de gymnastique",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7ce56e1880a13586",
-      "dates": [
-        "2026-12-08",
-        "2026-12-15",
-        "2026-12-22",
-        "2026-12-29"
-      ]
-    },
-    {
-      "id": "ev-7da0a7e52e2dd50e",
-      "title": "Stages cyanotype",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7da0a7e52e2dd50e",
-      "dates": [
-        "2027-01-10"
-      ]
-    },
-    {
-      "id": "ev-8248ed2ff90f7954",
-      "title": "Repas et soirée animée de noël avec line 7",
-      "category": "Événement",
-      "url": "/agenda.html#ev-8248ed2ff90f7954",
-      "dates": [
-        "2026-12-18"
-      ]
-    },
-    {
       "id": "ev-8b8af8b80b0515af",
       "title": "Soirée raclette",
       "category": "Événement",
@@ -514,81 +218,12 @@
       ]
     },
     {
-      "id": "ev-8f754fa924dd36e5",
-      "title": "Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac",
-      "category": "Événement",
-      "url": "/agenda.html#ev-8f754fa924dd36e5"
-    },
-    {
-      "id": "ev-93d023620d13d879",
-      "title": "Escape game : urgence paléo adulte",
-      "category": "Événement",
-      "url": "/agenda.html#ev-93d023620d13d879",
-      "dates": [
-        "2026-12-24",
-        "2026-12-31"
-      ]
-    },
-    {
-      "id": "ev-9841604851e3c1eb",
-      "title": "Visite guidée famille 1er dimanche du mois",
-      "category": "Événement",
-      "url": "/agenda.html#ev-9841604851e3c1eb",
-      "dates": [
-        "2027-01-03",
-        "2027-02-07"
-      ]
-    },
-    {
-      "id": "ev-9852d2f92f552815",
-      "title": "Marché de noel de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-9852d2f92f552815",
-      "dates": [
-        "2026-12-20"
-      ]
-    },
-    {
       "id": "ev-9e5ae320402f7121",
       "title": "Journée mexicaine : déjeuner et loto",
       "category": "Événement",
       "url": "/agenda.html#ev-9e5ae320402f7121",
       "dates": [
         "2026-12-08"
-      ]
-    },
-    {
-      "id": "ev-9f16bb6c1eabc6e1",
-      "title": "Cinéma \"Demain je tombe amoureux\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-9f16bb6c1eabc6e1"
-    },
-    {
-      "id": "ev-a0e39b2c7adaa68d",
-      "title": "Montée au clocher de la cathédrale saint-fulcran",
-      "category": "Événement",
-      "url": "/agenda.html#ev-a0e39b2c7adaa68d",
-      "dates": [
-        "2026-12-26",
-        "2027-01-23"
-      ]
-    },
-    {
-      "id": "ev-aac87de05705d1dd",
-      "title": "Cercle de lecture",
-      "category": "Événement",
-      "url": "/agenda.html#ev-aac87de05705d1dd",
-      "dates": [
-        "2026-12-10"
-      ]
-    },
-    {
-      "id": "ev-ab8eb1067fbef278",
-      "title": "Réveillon de la saint sylvestre",
-      "category": "Événement",
-      "url": "/agenda.html#ev-ab8eb1067fbef278",
-      "dates": [
-        "2026-12-31"
       ]
     },
     {
@@ -601,98 +236,6 @@
       ]
     },
     {
-      "id": "ev-aee9609f872362cd",
-      "title": "Visite guidée de l’exposition \"météorites entre ciel et terre\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-aee9609f872362cd",
-      "dates": [
-        "2026-12-09",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-16",
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-20",
-        "2026-12-26",
-        "2026-12-27",
-        "2026-12-30",
-        "2027-01-02",
-        "2027-01-03",
-        "2027-01-06",
-        "2027-01-08",
-        "2027-01-09",
-        "2027-01-13",
-        "2027-01-15",
-        "2027-01-16",
-        "2027-01-20",
-        "2027-01-22",
-        "2027-01-23",
-        "2027-01-27",
-        "2027-01-29",
-        "2027-01-30",
-        "2027-02-03",
-        "2027-02-05",
-        "2027-02-06",
-        "2027-02-10",
-        "2027-02-11",
-        "2027-02-13",
-        "2027-02-14",
-        "2027-02-17",
-        "2027-02-18",
-        "2027-02-20",
-        "2027-02-21",
-        "2027-02-24",
-        "2027-02-26",
-        "2027-02-27",
-        "2027-03-03",
-        "2027-03-05",
-        "2027-03-06",
-        "2027-03-10",
-        "2027-03-12",
-        "2027-03-13",
-        "2027-03-17",
-        "2027-03-19",
-        "2027-03-20",
-        "2027-03-24",
-        "2027-03-26",
-        "2027-03-27",
-        "2027-03-31",
-        "2027-04-02",
-        "2027-04-03",
-        "2027-04-21",
-        "2027-04-23",
-        "2027-04-24",
-        "2027-04-28",
-        "2027-04-30",
-        "2027-05-01",
-        "2027-05-05",
-        "2027-05-07",
-        "2027-05-08",
-        "2027-05-12",
-        "2027-05-14",
-        "2027-05-15",
-        "2027-05-19",
-        "2027-05-21",
-        "2027-05-22",
-        "2027-05-26",
-        "2027-05-28",
-        "2027-05-29",
-        "2027-06-02",
-        "2027-06-04",
-        "2027-06-05",
-        "2027-06-09",
-        "2027-06-11",
-        "2027-06-12",
-        "2027-06-16",
-        "2027-06-18",
-        "2027-06-19",
-        "2027-06-23",
-        "2027-06-25",
-        "2027-06-26",
-        "2027-06-30"
-      ]
-    },
-    {
       "id": "ev-b09ddd8dbaae282c",
       "title": "Soirée moules-frites",
       "category": "Événement",
@@ -702,35 +245,10 @@
       ]
     },
     {
-      "id": "ev-b412b3f7ec7f3fb4",
-      "title": "Anouck manzoni, anagogie - musée de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-b412b3f7ec7f3fb4"
-    },
-    {
-      "id": "ev-b526c8d58ca0dd55",
-      "title": "Rétrospective gaston arnal",
-      "category": "Événement",
-      "url": "/agenda.html#ev-b526c8d58ca0dd55"
-    },
-    {
       "id": "ev-b5708ccb10e3bb5d",
       "title": "Viens décorer notre sapin de  noël",
       "category": "Événement",
       "url": "/agenda.html#ev-b5708ccb10e3bb5d"
-    },
-    {
-      "id": "ev-c3a6ec1aa39ed753",
-      "title": "Visite « flash »",
-      "category": "Événement",
-      "url": "/agenda.html#ev-c3a6ec1aa39ed753",
-      "dates": [
-        "2026-12-19",
-        "2026-12-22",
-        "2026-12-26",
-        "2026-12-29",
-        "2027-01-02"
-      ]
     },
     {
       "id": "ev-c6880bcf99078314",
@@ -742,148 +260,16 @@
       ]
     },
     {
-      "id": "ev-cdf9ad9f72edbb65",
-      "title": "Animations a la médiathèque",
-      "category": "Événement",
-      "url": "/agenda.html#ev-cdf9ad9f72edbb65"
-    },
-    {
-      "id": "ev-ce6b59898b43877c",
-      "title": "Après midi jeux de société",
-      "category": "Événement",
-      "url": "/agenda.html#ev-ce6b59898b43877c",
-      "dates": [
-        "2026-12-15"
-      ]
-    },
-    {
       "id": "ev-d4b1a089c4a97654",
       "title": "Still life with pomegranates",
       "category": "Événement",
       "url": "/agenda.html#ev-d4b1a089c4a97654"
     },
     {
-      "id": "ev-d527a6ec4b78f049",
-      "title": "Marché de noël à l’atelier muska",
-      "category": "Événement",
-      "url": "/agenda.html#ev-d527a6ec4b78f049"
-    },
-    {
-      "id": "ev-d74818459c7cc81c",
-      "title": "Cinéma \"Astérix le Royaume de Nubie\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-d74818459c7cc81c"
-    },
-    {
       "id": "ev-e92858a1ac8e2476",
       "title": "Gratiferia",
       "category": "Événement",
       "url": "/agenda.html#ev-e92858a1ac8e2476",
-      "dates": [
-        "2026-12-13"
-      ]
-    },
-    {
-      "id": "ev-eb6a605a9a4fcfd6",
-      "title": "Escape game : urgence paléo famille",
-      "category": "Événement",
-      "url": "/agenda.html#ev-eb6a605a9a4fcfd6",
-      "dates": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-29",
-        "2026-12-30"
-      ]
-    },
-    {
-      "id": "ev-ee6f14d497be7e09",
-      "title": "Séances au cinéma lutéva",
-      "category": "Événement",
-      "url": "/agenda.html#ev-ee6f14d497be7e09"
-    },
-    {
-      "id": "ev-ee968489fc656cd8",
-      "title": "Voyages sonores, gongs, bols chantants, didgeridoos",
-      "category": "Événement",
-      "url": "/agenda.html#ev-ee968489fc656cd8",
-      "dates": [
-        "2026-12-09",
-        "2026-12-16",
-        "2026-12-23",
-        "2026-12-30",
-        "2027-01-06",
-        "2027-01-13",
-        "2027-01-20",
-        "2027-01-27",
-        "2027-02-03",
-        "2027-02-10",
-        "2027-02-17",
-        "2027-02-24",
-        "2027-03-03",
-        "2027-03-10",
-        "2027-03-17",
-        "2027-03-24",
-        "2027-03-31",
-        "2027-04-07",
-        "2027-04-14",
-        "2027-04-21",
-        "2027-04-28",
-        "2027-05-05",
-        "2027-05-12",
-        "2027-05-19",
-        "2027-05-26",
-        "2027-06-02",
-        "2027-06-09",
-        "2027-06-16",
-        "2027-06-23",
-        "2027-06-30"
-      ]
-    },
-    {
-      "id": "ev-eeea0189bbb720e3",
-      "title": "Concert de noël au profit de france choroïderemie",
-      "category": "Événement",
-      "url": "/agenda.html#ev-eeea0189bbb720e3",
-      "dates": [
-        "2026-12-13"
-      ]
-    },
-    {
-      "id": "ev-f319aba2dae313c7",
-      "title": "La magie de noël à lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-f319aba2dae313c7"
-    },
-    {
-      "id": "ev-f3da443795d732ea",
-      "title": "La visite du passionné",
-      "category": "Événement",
-      "url": "/agenda.html#ev-f3da443795d732ea",
-      "dates": [
-        "2026-12-22",
-        "2026-12-29"
-      ]
-    },
-    {
-      "id": "ev-f4941140a6e5e7e7",
-      "title": "Cinéma \"Changer l’eau des fleurs\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-f4941140a6e5e7e7"
-    },
-    {
-      "id": "ev-f8d7df212e890bc8",
-      "title": "Les dimanches du patrimoine : l’apothicairerie, ancienne pharmacie de l’hôpital de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-f8d7df212e890bc8",
-      "dates": [
-        "2027-01-10"
-      ]
-    },
-    {
-      "id": "ev-fa39084248d44556",
-      "title": "Loto à lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-fa39084248d44556",
       "dates": [
         "2026-12-13"
       ]
