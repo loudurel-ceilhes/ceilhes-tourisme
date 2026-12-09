@@ -6,7 +6,7 @@
       "category": "Page du guide",
       "url": "/agenda.html",
       "description": "Concerts, marchés, fêtes et animations à Ceilhes-et-Rocozels, Avène, Lunas, Lodève, Sylvanès et Camarès. Mis à jour chaque jour.",
-      "keywords": " À Ceilhes-et-Rocozels Atelier \"apprenez à vous soigner naturellement\" Aux alentours Still life with pomegranates Viens décorer notre sapin de noël Gratiferia Soirée karaoké Arty lab Les soirées de Cénomes Moules-frites de décembre Soirée raclette Soirée moules-frites Soirée raclette Soirée moules-frites Soirée raclette Les rendez-vous immanquables La fête votive Le marché des producteurs Les soirées de L’Esquirol"
+      "keywords": " À Ceilhes-et-Rocozels Atelier \"apprenez à vous soigner naturellement\" Aux alentours Animations a la médiathèque Anouck manzoni, anagogie - musée de lodève Cours de couture La magie de noël à lodève Marché de noël à l’atelier muska Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac Rencontre avec l’art visionnaire & les peuples premiers Répare & vélo Rétrospective gaston arnal Séances au cinéma lutéva Still life with pomegranates Viens décorer notre sapin de noël Visite guidée de l’exposition \"météorites entre ciel et terre\" Voyages sonores, gongs, bols chantants, didgeridoos Cercle de lecture Cinéma \"Documentaire - Gabin\" Marché traditionnel de lodève Brocante - vide-grenier de lodève Concert de noël au profit de france choroïderemie Gratiferia Loto à lodève Projection du film \" naïs de marcel pagnol \" Après midi jeux de société Cours de gymnastique Soirée karaoké Arty lab Cinéma \"Demain je tombe amoureux\" Feu d’artifice et apéritif de noël Repas et soirée animée de noël avec line 7 Lodève en fête ! animation et gourmandises de noël Visite « flash » Marché de noel de lodève Parade de noël et feu d’artifice Visite guidée famille de l’exposition «météorites entre ciel et terre » Escape game : urgence paléo famille La grande expérience du professeur rafouh La visite du passionné Mission cosmos : créez en famille ! Petites histoires de dino Cinéma \"Astérix le Royaume de Nubie\" Escape game : urgence paléo adulte Montée au clocher de la cathédrale saint-fulcran « faites un voeu » Réveillon de la saint sylvestre Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\" Visite guidée famille 1er dimanche du mois Cinéma \"Changer l’eau des fleurs\" Les dimanches du patrimoine : l’apothicairerie, ancienne pharmacie de l’hôpital de lodève"
     },
     {
       "title": "Aux alentours",
@@ -310,10 +310,31 @@
       "keywords": ""
     },
     {
+      "title": "Lodève en fête ! animation et gourmandises de noël",
+      "category": "Événement",
+      "url": "/agenda.html#ev-09d3850993824a29",
+      "description": "Dates annoncées : 19 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "La grande expérience du professeur rafouh",
+      "category": "Événement",
+      "url": "/agenda.html#ev-0c522b889a9a6547",
+      "description": "Dates annoncées : 22 décembre 2026 · 23 décembre 2026 · 9 février 2027 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
       "title": "Atelier \"apprenez à vous soigner naturellement\"",
       "category": "Événement",
       "url": "/agenda.html#ev-146a0b1ef64517e9",
       "description": "Dates annoncées : 15 décembre 2026 · 19 janvier 2027.",
+      "keywords": ""
+    },
+    {
+      "title": "Parade de noël et feu d’artifice",
+      "category": "Événement",
+      "url": "/agenda.html#ev-18e3ef5b49e23193",
+      "description": "Dates annoncées : 20 décembre 2026.",
       "keywords": ""
     },
     {
@@ -331,6 +352,34 @@
       "keywords": ""
     },
     {
+      "title": "Mission cosmos : créez en famille !",
+      "category": "Événement",
+      "url": "/agenda.html#ev-22eb7d1d2598276c",
+      "description": "Dates annoncées : 22 décembre 2026 · 23 décembre 2026 · 29 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Cinéma \"Documentaire - Gabin\"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-2bcaeeac5143a908",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Répare & vélo",
+      "category": "Événement",
+      "url": "/agenda.html#ev-2c378e48296df3a9",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Marché traditionnel de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-3c7f42a6b1b86324",
+      "description": "Dates annoncées : 12 décembre 2026 · 19 décembre 2026 · 26 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
       "title": "Soirée raclette",
       "category": "Événement",
       "url": "/agenda.html#ev-5d56b89fb24e82a7",
@@ -338,10 +387,94 @@
       "keywords": ""
     },
     {
+      "title": "Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-603bb2c5c5e4adc1",
+      "description": "Dates annoncées : 3 janvier 2027 · 7 février 2027 · 7 mars 2027 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Petites histoires de dino",
+      "category": "Événement",
+      "url": "/agenda.html#ev-62294f8b47c905ef",
+      "description": "Dates annoncées : 22 décembre 2026 · 29 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Feu d’artifice et apéritif de noël",
+      "category": "Événement",
+      "url": "/agenda.html#ev-629814bdaaa341e4",
+      "description": "Dates annoncées : 18 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Brocante  - vide-grenier de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-654e0e8c07db3eea",
+      "description": "Dates annoncées : 13 décembre 2026 · 20 décembre 2026 · 27 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Visite guidée famille de l’exposition «météorites entre ciel et terre »",
+      "category": "Événement",
+      "url": "/agenda.html#ev-6b7e6f5c4c96e05c",
+      "description": "Dates annoncées : 20 décembre 2026 · 23 décembre 2026 · 27 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
       "title": "Soirée karaoké",
       "category": "Événement",
       "url": "/agenda.html#ev-703545e8c7d11392",
       "description": "Dates annoncées : 15 décembre 2026 · 22 décembre 2026 · 29 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Cours de couture",
+      "category": "Événement",
+      "url": "/agenda.html#ev-725cd1ff3cd252be",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "« faites un voeu »",
+      "category": "Événement",
+      "url": "/agenda.html#ev-7812853921e550ab",
+      "description": "Dates annoncées : 29 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Rencontre avec l’art visionnaire & les peuples premiers",
+      "category": "Événement",
+      "url": "/agenda.html#ev-7921bd4edebc8756",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Projection du film \" naïs de marcel pagnol \"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-7caace8ad7041b6a",
+      "description": "Dates annoncées : 13 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Cours de gymnastique",
+      "category": "Événement",
+      "url": "/agenda.html#ev-7ce56e1880a13586",
+      "description": "Dates annoncées : 15 décembre 2026 · 22 décembre 2026 · 29 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Stages cyanotype",
+      "category": "Événement",
+      "url": "/agenda.html#ev-7da0a7e52e2dd50e",
+      "description": "Dates annoncées : 10 janvier 2027.",
+      "keywords": ""
+    },
+    {
+      "title": "Repas et soirée animée de noël avec line 7",
+      "category": "Événement",
+      "url": "/agenda.html#ev-8248ed2ff90f7954",
+      "description": "Dates annoncées : 18 décembre 2026.",
       "keywords": ""
     },
     {
@@ -359,10 +492,73 @@
       "keywords": ""
     },
     {
+      "title": "Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac",
+      "category": "Événement",
+      "url": "/agenda.html#ev-8f754fa924dd36e5",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Escape game : urgence paléo adulte",
+      "category": "Événement",
+      "url": "/agenda.html#ev-93d023620d13d879",
+      "description": "Dates annoncées : 24 décembre 2026 · 31 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Visite guidée famille 1er dimanche du mois",
+      "category": "Événement",
+      "url": "/agenda.html#ev-9841604851e3c1eb",
+      "description": "Dates annoncées : 3 janvier 2027 · 7 février 2027.",
+      "keywords": ""
+    },
+    {
+      "title": "Marché de noel de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-9852d2f92f552815",
+      "description": "Dates annoncées : 20 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Cinéma \"Demain je tombe amoureux\"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-9f16bb6c1eabc6e1",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Montée au clocher de la cathédrale saint-fulcran",
+      "category": "Événement",
+      "url": "/agenda.html#ev-a0e39b2c7adaa68d",
+      "description": "Dates annoncées : 26 décembre 2026 · 23 janvier 2027.",
+      "keywords": ""
+    },
+    {
+      "title": "Cercle de lecture",
+      "category": "Événement",
+      "url": "/agenda.html#ev-aac87de05705d1dd",
+      "description": "Dates annoncées : 10 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Réveillon de la saint sylvestre",
+      "category": "Événement",
+      "url": "/agenda.html#ev-ab8eb1067fbef278",
+      "description": "Dates annoncées : 31 décembre 2026.",
+      "keywords": ""
+    },
+    {
       "title": "Moules-frites de décembre",
       "category": "Événement",
       "url": "/agenda.html#ev-ac8104e61188c7f4",
       "description": "Dates annoncées : 18 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Visite guidée de l’exposition \"météorites entre ciel et terre\"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-aee9609f872362cd",
+      "description": "Dates annoncées : 9 décembre 2026 · 11 décembre 2026 · 12 décembre 2026 · autres dates sur la fiche.",
       "keywords": ""
     },
     {
@@ -373,10 +569,45 @@
       "keywords": ""
     },
     {
+      "title": "Anouck manzoni, anagogie - musée de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-b412b3f7ec7f3fb4",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Rétrospective gaston arnal",
+      "category": "Événement",
+      "url": "/agenda.html#ev-b526c8d58ca0dd55",
+      "description": "",
+      "keywords": ""
+    },
+    {
       "title": "Viens décorer notre sapin de  noël",
       "category": "Événement",
       "url": "/agenda.html#ev-b5708ccb10e3bb5d",
       "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Visite « flash »",
+      "category": "Événement",
+      "url": "/agenda.html#ev-c3a6ec1aa39ed753",
+      "description": "Dates annoncées : 19 décembre 2026 · 22 décembre 2026 · 26 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Animations a la médiathèque",
+      "category": "Événement",
+      "url": "/agenda.html#ev-cdf9ad9f72edbb65",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Après midi jeux de société",
+      "category": "Événement",
+      "url": "/agenda.html#ev-ce6b59898b43877c",
+      "description": "Dates annoncées : 15 décembre 2026.",
       "keywords": ""
     },
     {
@@ -387,9 +618,86 @@
       "keywords": ""
     },
     {
+      "title": "Marché de noël à l’atelier muska",
+      "category": "Événement",
+      "url": "/agenda.html#ev-d527a6ec4b78f049",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Cinéma \"Astérix le Royaume de Nubie\"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-d74818459c7cc81c",
+      "description": "",
+      "keywords": ""
+    },
+    {
       "title": "Gratiferia",
       "category": "Événement",
       "url": "/agenda.html#ev-e92858a1ac8e2476",
+      "description": "Dates annoncées : 13 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Escape game : urgence paléo famille",
+      "category": "Événement",
+      "url": "/agenda.html#ev-eb6a605a9a4fcfd6",
+      "description": "Dates annoncées : 22 décembre 2026 · 23 décembre 2026 · 29 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Séances au cinéma lutéva",
+      "category": "Événement",
+      "url": "/agenda.html#ev-ee6f14d497be7e09",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Voyages sonores, gongs, bols chantants, didgeridoos",
+      "category": "Événement",
+      "url": "/agenda.html#ev-ee968489fc656cd8",
+      "description": "Dates annoncées : 9 décembre 2026 · 16 décembre 2026 · 23 décembre 2026 · autres dates sur la fiche.",
+      "keywords": ""
+    },
+    {
+      "title": "Concert de noël au profit de france choroïderemie",
+      "category": "Événement",
+      "url": "/agenda.html#ev-eeea0189bbb720e3",
+      "description": "Dates annoncées : 13 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "La magie de noël à lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-f319aba2dae313c7",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "La visite du passionné",
+      "category": "Événement",
+      "url": "/agenda.html#ev-f3da443795d732ea",
+      "description": "Dates annoncées : 22 décembre 2026 · 29 décembre 2026.",
+      "keywords": ""
+    },
+    {
+      "title": "Cinéma \"Changer l’eau des fleurs\"",
+      "category": "Événement",
+      "url": "/agenda.html#ev-f4941140a6e5e7e7",
+      "description": "",
+      "keywords": ""
+    },
+    {
+      "title": "Les dimanches du patrimoine : l’apothicairerie, ancienne pharmacie de l’hôpital de lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-f8d7df212e890bc8",
+      "description": "Dates annoncées : 10 janvier 2027.",
+      "keywords": ""
+    },
+    {
+      "title": "Loto à lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-fa39084248d44556",
       "description": "Dates annoncées : 13 décembre 2026.",
       "keywords": ""
     },
