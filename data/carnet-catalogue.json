@@ -595,7 +595,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-aee9609f872362cd",
       "dates": [
-        "2026-12-09",
         "2026-12-11",
         "2026-12-12",
         "2026-12-16",
@@ -787,7 +786,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-ee968489fc656cd8",
       "dates": [
-        "2026-12-09",
         "2026-12-16",
         "2026-12-23",
         "2026-12-30",
@@ -866,6 +864,15 @@
       "url": "/agenda.html#ev-fa39084248d44556",
       "dates": [
         "2026-12-13"
+      ]
+    },
+    {
+      "id": "ev-fddbb30d49199645",
+      "title": "Contes de la vallée de l’hérault / le maquis / lodève",
+      "category": "Événement",
+      "url": "/agenda.html#ev-fddbb30d49199645",
+      "dates": [
+        "2026-12-11"
       ]
     },
     {
