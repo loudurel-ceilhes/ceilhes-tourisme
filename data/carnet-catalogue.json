@@ -171,12 +171,6 @@
       ]
     },
     {
-      "id": "ev-2bcaeeac5143a908",
-      "title": "Cinéma \"Documentaire - Gabin\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-2bcaeeac5143a908"
-    },
-    {
       "id": "ev-2c378e48296df3a9",
       "title": "Répare & vélo",
       "category": "Événement",
@@ -294,7 +288,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-654e0e8c07db3eea",
       "dates": [
-        "2026-12-13",
         "2026-12-20",
         "2026-12-27",
         "2027-01-03",
@@ -453,15 +446,6 @@
       "title": "Rencontre avec l’art visionnaire & les peuples premiers",
       "category": "Événement",
       "url": "/agenda.html#ev-7921bd4edebc8756"
-    },
-    {
-      "id": "ev-7caace8ad7041b6a",
-      "title": "Projection du film \" naïs de marcel pagnol \"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7caace8ad7041b6a",
-      "dates": [
-        "2026-12-13"
-      ]
     },
     {
       "id": "ev-7ce56e1880a13586",
@@ -742,15 +726,6 @@
       "url": "/agenda.html#ev-d74818459c7cc81c"
     },
     {
-      "id": "ev-e92858a1ac8e2476",
-      "title": "Gratiferia",
-      "category": "Événement",
-      "url": "/agenda.html#ev-e92858a1ac8e2476",
-      "dates": [
-        "2026-12-13"
-      ]
-    },
-    {
       "id": "ev-eb6a605a9a4fcfd6",
       "title": "Escape game : urgence paléo famille",
       "category": "Événement",
@@ -806,15 +781,6 @@
       ]
     },
     {
-      "id": "ev-eeea0189bbb720e3",
-      "title": "Concert de noël au profit de france choroïderemie",
-      "category": "Événement",
-      "url": "/agenda.html#ev-eeea0189bbb720e3",
-      "dates": [
-        "2026-12-13"
-      ]
-    },
-    {
       "id": "ev-f319aba2dae313c7",
       "title": "La magie de noël à lodève",
       "category": "Événement",
@@ -843,15 +809,6 @@
       "url": "/agenda.html#ev-f8d7df212e890bc8",
       "dates": [
         "2027-01-10"
-      ]
-    },
-    {
-      "id": "ev-fa39084248d44556",
-      "title": "Loto à lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-fa39084248d44556",
-      "dates": [
-        "2026-12-13"
       ]
     },
     {
