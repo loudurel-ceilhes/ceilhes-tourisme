@@ -122,15 +122,6 @@
       ]
     },
     {
-      "id": "ev-18e3ef5b49e23193",
-      "title": "Parade de noël et feu d’artifice",
-      "category": "Événement",
-      "url": "/agenda.html#ev-18e3ef5b49e23193",
-      "dates": [
-        "2026-12-20"
-      ]
-    },
-    {
       "id": "ev-1bbf8d4fa8eaccf7",
       "title": "Soirée raclette",
       "category": "Événement",
@@ -268,7 +259,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-654e0e8c07db3eea",
       "dates": [
-        "2026-12-20",
         "2026-12-27",
         "2027-01-03",
         "2027-01-10",
@@ -330,7 +320,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-6b7e6f5c4c96e05c",
       "dates": [
-        "2026-12-20",
         "2026-12-23",
         "2026-12-27",
         "2026-12-29",
@@ -481,21 +470,6 @@
       ]
     },
     {
-      "id": "ev-9852d2f92f552815",
-      "title": "Marché de noël de lodève",
-      "category": "Événement",
-      "url": "/agenda.html#ev-9852d2f92f552815",
-      "dates": [
-        "2026-12-20"
-      ]
-    },
-    {
-      "id": "ev-9f16bb6c1eabc6e1",
-      "title": "Cinéma \"Demain je tombe amoureux\"",
-      "category": "Événement",
-      "url": "/agenda.html#ev-9f16bb6c1eabc6e1"
-    },
-    {
       "id": "ev-a0e39b2c7adaa68d",
       "title": "Montée au clocher de la cathédrale saint-fulcran",
       "category": "Événement",
@@ -520,7 +494,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-aee9609f872362cd",
       "dates": [
-        "2026-12-20",
         "2026-12-26",
         "2026-12-27",
         "2026-12-30",
