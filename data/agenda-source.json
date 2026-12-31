@@ -646,7 +646,7 @@
   "cenomes": {
     "source": "https://esquirols.fr/assets/data/ardoise-cenomes.json",
     "receivedOn": "2026-12-31",
-    "sha256": "0be77604e470a1703de7185a0fe8861f1bf8ba699b8078780c35029b4a97f241",
+    "sha256": "9ee235c78dc33da7ddb137443a51ea7fc2e504e032938aba546aefbd21489d5c",
     "data": {
       "version": 1,
       "timezone": "Europe/Paris",
@@ -709,7 +709,10 @@
             "Raclette — le premier vendredi soir du mois"
           ],
           "priceEur": null,
-          "startsOn": "2026-11-14"
+          "startsOn": "2026-11-14",
+          "excludedDates": [
+            "2027-01-01"
+          ]
         },
         {
           "id": "moules-frites",
