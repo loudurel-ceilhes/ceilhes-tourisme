@@ -6,7 +6,7 @@
       "category": "Page du guide",
       "url": "/agenda.html",
       "description": "Concerts, marchés, fêtes et animations à Ceilhes-et-Rocozels, Avène, Lunas, Lodève, Sylvanès et Camarès. Mis à jour chaque jour.",
-      "keywords": " À Ceilhes-et-Rocozels Atelier \"apprenez à vous soigner naturellement\" Aux alentours Animations a la médiathèque Anouck manzoni, anagogie - musée de lodève Escape game : urgence paléo adulte Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac Rencontre avec l’art visionnaire & les peuples premiers Rétrospective gaston arnal Réveillon de la saint sylvestre Séances au cinéma lutéva Still life with pomegranates Cours de couture Répare & vélo Marché traditionnel de lodève Visite « flash » Visite guidée de l’exposition \"météorites entre ciel et terre\" Brocante - vide-grenier de lodève Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\" Visite guidée famille 1er dimanche du mois Soirée karaoké Voyages sonores, gongs, bols chantants, didgeridoos Cinéma \"Changer l’eau des fleurs\" Les dimanches du patrimoine : l’apothicairerie, ancienne pharmacie de l’hôpital de lodève Stages cyanotype Montée au clocher de la cathédrale saint-fulcran La grande expérience du professeur rafouh Visite guidée famille de l’exposition «météorites entre ciel et terre » Les soirées de Cénomes Soirée moules-frites Soirée raclette Soirée moules-frites Soirée raclette Soirée moules-frites Les rendez-vous immanquables La fête votive Le marché des producteurs Les soirées de L’Esquirol"
+      "keywords": " À Ceilhes-et-Rocozels Atelier \"apprenez à vous soigner naturellement\" Aux alentours Anouck manzoni, anagogie - musée de lodève Cours de couture Répare & vélo Still life with pomegranates Marché traditionnel de lodève Visite « flash » Visite guidée de l’exposition \"météorites entre ciel et terre\" Brocante - vide-grenier de lodève Visite guidée 1er dimanche du mois \"météorites entre ciel et terre\" Visite guidée famille 1er dimanche du mois Soirée karaoké Voyages sonores, gongs, bols chantants, didgeridoos Cinéma \"Changer l’eau des fleurs\" Les dimanches du patrimoine : l’apothicairerie, ancienne pharmacie de l’hôpital de lodève Stages cyanotype Montée au clocher de la cathédrale saint-fulcran La grande expérience du professeur rafouh Visite guidée famille de l’exposition «météorites entre ciel et terre » Les soirées de Cénomes Soirée moules-frites Soirée raclette Soirée moules-frites Soirée raclette Soirée moules-frites Les rendez-vous immanquables La fête votive Le marché des producteurs Les soirées de L’Esquirol"
     },
     {
       "title": "Aux alentours",
@@ -394,13 +394,6 @@
       "keywords": ""
     },
     {
-      "title": "Rencontre avec l’art visionnaire & les peuples premiers",
-      "category": "Événement",
-      "url": "/agenda.html#ev-7921bd4edebc8756",
-      "description": "",
-      "keywords": ""
-    },
-    {
       "title": "Stages cyanotype",
       "category": "Événement",
       "url": "/agenda.html#ev-7da0a7e52e2dd50e",
@@ -415,20 +408,6 @@
       "keywords": ""
     },
     {
-      "title": "Noël à la boutique \"vitrine de territoire\" de l’office de tourisme lodévois et larzac",
-      "category": "Événement",
-      "url": "/agenda.html#ev-8f754fa924dd36e5",
-      "description": "",
-      "keywords": ""
-    },
-    {
-      "title": "Escape game : urgence paléo adulte",
-      "category": "Événement",
-      "url": "/agenda.html#ev-93d023620d13d879",
-      "description": "Dates annoncées : 31 décembre 2026.",
-      "keywords": ""
-    },
-    {
       "title": "Visite guidée famille 1er dimanche du mois",
       "category": "Événement",
       "url": "/agenda.html#ev-9841604851e3c1eb",
@@ -440,13 +419,6 @@
       "category": "Événement",
       "url": "/agenda.html#ev-a0e39b2c7adaa68d",
       "description": "Dates annoncées : 23 janvier 2027.",
-      "keywords": ""
-    },
-    {
-      "title": "Réveillon de la saint sylvestre",
-      "category": "Événement",
-      "url": "/agenda.html#ev-ab8eb1067fbef278",
-      "description": "Dates annoncées : 31 décembre 2026.",
       "keywords": ""
     },
     {
@@ -471,13 +443,6 @@
       "keywords": ""
     },
     {
-      "title": "Rétrospective gaston arnal",
-      "category": "Événement",
-      "url": "/agenda.html#ev-b526c8d58ca0dd55",
-      "description": "",
-      "keywords": ""
-    },
-    {
       "title": "Visite « flash »",
       "category": "Événement",
       "url": "/agenda.html#ev-c3a6ec1aa39ed753",
@@ -485,23 +450,9 @@
       "keywords": ""
     },
     {
-      "title": "Animations a la médiathèque",
-      "category": "Événement",
-      "url": "/agenda.html#ev-cdf9ad9f72edbb65",
-      "description": "",
-      "keywords": ""
-    },
-    {
       "title": "Still life with pomegranates",
       "category": "Événement",
       "url": "/agenda.html#ev-d4b1a089c4a97654",
-      "description": "",
-      "keywords": ""
-    },
-    {
-      "title": "Séances au cinéma lutéva",
-      "category": "Événement",
-      "url": "/agenda.html#ev-ee6f14d497be7e09",
       "description": "",
       "keywords": ""
     },
